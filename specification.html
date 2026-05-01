@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>SMOOTH & ROUGH — Final Product Specification</title>
+<style>
+  @page { size: A4; margin: 20mm 18mm; }
+  * { box-sizing: border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #3a3a3a; line-height: 1.6; max-width: 210mm; margin: 0 auto; padding: 20px; }
+  h1 { font-size: 28pt; color: #5a4a3a; border-bottom: 3px solid #c4a87a; padding-bottom: 10px; margin-top: 40px; }
+  h2 { font-size: 18pt; color: #5a4a3a; border-bottom: 1px solid #e0d8c8; padding-bottom: 6px; margin-top: 30px; }
+  h3 { font-size: 14pt; color: #8a7a6a; margin-top: 20px; }
+  .cover { text-align: center; padding: 60px 0; page-break-after: always; }
+  .cover h1 { font-size: 36pt; border: none; }
+  .cover .subtitle { font-size: 16pt; color: #8a7a6a; font-style: italic; margin-top: 10px; }
+  .cover .tagline { font-size: 14pt; color: #c4a87a; margin-top: 30px; font-style: italic; }
+  .cover .meta { font-size: 11pt; color: #aaa; margin-top: 40px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 11pt; }
+  th { background: #f5efe5; color: #5a4a3a; text-align: left; padding: 8px 10px; border: 1px solid #e0d8c8; font-weight: bold; }
+  td { padding: 7px 10px; border: 1px solid #e0d8c8; }
+  tr:nth-child(even) td { background: #faf8f5; }
+  .img-container { text-align: center; margin: 20px 0; }
+  .img-container img { max-width: 100%; height: auto; border: 1px solid #e0d8c8; border-radius: 4px; }
+  .img-caption { font-size: 10pt; color: #aaa; margin-top: 5px; font-style: italic; }
+  .highlight { background: #f5efe5; padding: 12px 16px; border-left: 4px solid #c4a87a; margin: 15px 0; border-radius: 0 4px 4px 0; }
+  .phase-header { background: #5a4a3a; color: white; padding: 8px 16px; border-radius: 4px; display: inline-block; font-size: 12pt; margin-bottom: 10px; }
+  .safety-box { background: #fff5f5; border: 1px solid #e8c0c0; padding: 12px 16px; border-radius: 6px; margin: 15px 0; }
+  .safety-box h4 { color: #c0392b; margin: 0 0 8px 0; font-size: 12pt; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  .page-break { page-break-before: always; }
+  .toc { margin: 20px 0; }
+  .toc a { color: #5a4a3a; text-decoration: none; }
+  .toc li { margin-bottom: 8px; font-size: 12pt; }
+  .quote { font-style: italic; color: #8a7a6a; border-left: 3px solid #c4a87a; padding-left: 15px; margin: 15px 0; }
+  .footer { text-align: center; font-size: 9pt; color: #ccc; margin-top: 40px; padding-top: 10px; border-top: 1px solid #e0d8c8; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <h1>🌿 SMOOTH & ROUGH</h1>
+  <div class="subtitle">Bộ khám phá kết cấu bề mặt Montessori</div>
+  <div class="tagline">"Let their hands discover what words cannot teach."</div>
+  <div class="meta">
+    <p>Mã sản phẩm: MT-TR-001 · Dòng: Montessori Sensorial — Texture Series</p>
+    <p>Độ tuổi: 12–18 tháng</p>
+    <p>Phiên bản đặc tả hoàn chỉnh · 4 giai đoạn thiết kế</p>
+  </div>
+</div>
+
+<!-- TOC -->
+<h2>Mục lục</h2>
+<div class="toc">
+<ol>
+  <li>Tổng quan sản phẩm</li>
+  <li>Phase 1 — Educational Goal Profile</li>
+  <li>Phase 2 — Material & Ergonomic Specs</li>
+  <li>Phase 3 — Structural Concept (Cơ chế tự kiểm soát lỗi)</li>
+  <li>Phase 4 — Hướng dẫn sử dụng & Quan sát phát triển</li>
+  <li>Phase 5 — Packaging & Unboxing Experience</li>
+  <li>Bản vẽ kỹ thuật</li>
+  <li>Tiêu chuẩn an toàn</li>
+  <li>Bảo quản & Bền vững</li>
+</ol>
+</div>
+
+<div class="page-break"></div>
+
+<!-- 1. OVERVIEW -->
+<h2>1. Tổng quan sản phẩm</h2>
+
+<div class="quote">"Trẻ em không được dạy — chúng tự khám phá. Nhiệm vụ của đồ chơi là chuẩn bị môi trường, rồi lùi lại."</div>
+
+<p><strong>Smooth & Rough</strong> là một công cụ học tập giác quan — nơi trẻ 12–18 tháng lần đầu tiên hệ thống hóa thế giới xúc giác của mình thông qua trải nghiệm vật lý trực tiếp, không qua trung gian ngôn ngữ.</p>
+
+<table>
+<tr><th>Đặc điểm</th><th>Montessori chuẩn</th><th>Smooth & Rough</th></tr>
+<tr><td>Kiểm soát lỗi</td><td>Khay lắp hình</td><td>Vật lý tự nhiên — ma sát quyết định kết quả</td></tr>
+<tr><td>Vật liệu</td><td>Hỗn hợp (nhựa, vải, gỗ)</td><td>100% gỗ tự nhiên — cùng loài, khác kết cấu</td></tr>
+<tr><td>Cơ chế</td><td>Đặt vào chỗ</td><td>Lăn trên dốc — trực quan, không frustration</td></tr>
+<tr><td>Độ bền</td><td>2–3 năm</td><td>Nhiều thế hệ — gỗ beech nguyên khối</td></tr>
+</table>
+
+<div class="img-container">
+  <img src="product-overview.png" alt="Sản phẩm hoàn chỉnh">
+  <div class="img-caption">Hình 1: Tổng quan bộ sản phẩm Smooth & Rough</div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- PHASE 1 -->
+<h2>2. Phase 1 — Educational Goal Profile</h2>
+<span class="phase-header">🎓 Chuyên gia Tâm lý Giáo dục Montessori</span>
+
+<h3>Độ tuổi mục tiêu</h3>
+<p><strong>12–18 tháng tuổi</strong> — giai đoạn nhạy cảm với giác quan và vận động tinh. Trẻ đang hoàn thiện khả năng cầm nắm (pincer grasp), bắt đầu phân biệt rõ các kết cấu vật liệu qua xúc giác, và có nhu cầu lặp lại hành động để xây dựng kết nối thần kinh.</p>
+
+<h3>Mục tiêu giáo dục</h3>
+<table>
+<tr><th>Hạng mục</th><th>Mô tả</th></tr>
+<tr><td><strong>Kỹ năng cốt lõi</strong></td><td>Phân loại giác quan theo trật tự (sensory grading) — trẻ học cách sắp xếp vật thể theo một trật tự liên tục dựa trên một đặc điểm duy nhất</td></tr>
+<tr><td><strong>Lĩnh vực giác quan</strong></td><td>Xúc giác — kết cấu bề mặt (texture discrimination)</td></tr>
+<tr><td><strong>Nguyên lý Montessori</strong></td><td>Tự kiểm soát lỗi (control of error) qua bản chất vật liệu, không cần người lớn can thiệp</td></tr>
+<tr><td><strong>Mục tiêu dài hạn</strong></td><td>Nền tảng cho tư duy logic, so sánh, và phân loại — tiền đề của toán học</td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- PHASE 2 -->
+<h2>3. Phase 2 — Material & Ergonomic Specs</h2>
+<span class="phase-header">🔧 Kỹ sư Vật liệu & Công thái học</span>
+
+<h3>Thông số vận động tinh</h3>
+<table>
+<tr><th>Thông số</th><th>Giá trị</th><th>Lý do</th></tr>
+<tr><td>Kích thước mỗi miếng</td><td>⌀ 55mm × 18mm</td><td>Vừa lòng bàn tay nhỏ, đủ lớn để không nuốt</td></tr>
+<tr><td>Trọng lượng</td><td>30–50g</td><td>Đủ nặng để cảm nhận "thật tay"</td></tr>
+<tr><td>Bo tròn cạnh</td><td>R ≥ 3mm</td><td>An toàn khi trẻ đưa lên miệng</td></tr>
+<tr><td>Số lượng miếng</td><td>5</td><td>Thang gradation rõ ràng, không quá tải</td></tr>
+</table>
+
+<h3>Bảng vật liệu — 5 cấp kết cấu</h3>
+<p>Nguyên tắc: <strong>cùng một loại gỗ</strong> (beechwood) để trẻ chỉ tập trung vào kết cấu, không bị phân tán bởi màu sắc hay mùi.</p>
+
+<table>
+<tr><th>Miếng</th><th>Cấp độ</th><th>Kết cấu</th><th>Xử lý</th><th>Cảm nhận</th></tr>
+<tr><td><strong>A</strong></td><td>1 — Cực mịn</td><td>Nhẵn hoàn toàn</td><td>Chà nhám 400 grit + dầu tự nhiên</td><td>Như lụa, trượt nhẹ</td></tr>
+<tr><td><strong>B</strong></td><td>2 — Mịn</td><td>Mịn có gợn nhẹ</td><td>Chà nhám 220 grit + dầu</td><td>Vẫn mịn, "sóng" nhẹ</td></tr>
+<tr><td><strong>C</strong></td><td>3 — Trung bình</td><td>Vân gỗ lộ rõ</td><td>Bào nhẹ, giữ vân gỗ</td><td>"Sống", có hướng rõ</td></tr>
+<tr><td><strong>D</strong></td><td>4 — Thô</td><td>Nhám rõ rệt</td><td>Chà nhám 80 grit thô</td><td>Ngứa nhẹ</td></tr>
+<tr><td><strong>E</strong></td><td>5 — Cực nhám</td><td>Gỗ thô tự nhiên</td><td>Dao khắc nông</td><td>Kích thích mạnh</td></tr>
+</table>
+
+<h3>An toàn vật liệu</h3>
+<table>
+<tr><th>Yêu cầu</th><th>Chi tiết</th></tr>
+<tr><td>Gỗ</td><td>Beechwood châu Âu (FSC certified), không mắt gỗ, không nứt</td></tr>
+<tr><td>Dầu phủ</td><td>Dầu hạt lanh (linseed oil) hoặc dầu jojoba — an toàn nếu trẻ ngậm</td></tr>
+<tr><td>Keo</td><td>Không sử dụng — mỗi miếng là khối nguyên khối (monolithic)</td></tr>
+<tr><td>Kiểm định</td><td>EN 71 (châu Âu) / ASTM F963 (Mỹ)</td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- PHASE 3 -->
+<h2>4. Phase 3 — Structural Concept</h2>
+<span class="phase-header">🏗️ Nhà thiết kế Công nghiệp</span>
+
+<h3>Vấn đề cốt lõi</h3>
+<p>Trẻ 12–18 tháng chưa biết đọc, chưa hiểu hướng dẫn bằng lời. Cơ chế tự kiểm soát lỗi phải hoạt động <strong>hoàn toàn qua vật lý</strong>.</p>
+
+<h3>Phương án bị loại</h3>
+<table>
+<tr><th>Phương án</th><th>Lý do loại</th></tr>
+<tr><td>Khay có lỗ vừa khít</td><td>Trẻ chưa xoay khớp cổ tay đủ — gây frustration</td></tr>
+<tr><td>Mã màu</td><td>Phân tán khỏi mục tiêu xúc giác</td></tr>
+<tr><td>Đánh số / ký hiệu</td><td>Vô nghĩa với trẻ chưa biết chữ</td></tr>
+</table>
+
+<h3>✅ Phương án: Con lăn đôi (Dual Roller System)</h3>
+
+<div class="highlight">
+<strong>Nguyên lý:</strong> Trẻ lăn các miếng gỗ trên bề mặt dốc nhẹ. Kết cấu bề mặt quyết định tốc độ lăn → trẻ <strong>nhìn thấy kết quả</strong> ngay lập tức. Không cần ai giải thích.
+</div>
+
+<div class="img-container">
+  <img src="rolling-mechanism.png" alt="Cơ chế lăn">
+  <div class="img-caption">Hình 2: Cơ chế "Tự kiểm soát lỗi" — ma sát quyết định kết quả</div>
+</div>
+
+<table>
+<tr><th>Kết quả</th><th>Trẻ hiểu gì</th></tr>
+<tr><td>Miếng lăn xa</td><td>Mịn nhất — ít ma sát — nhìn là hiểu</td></tr>
+<tr><td>Miếng dừng ngay</td><td>Nhám nhất — nhiều ma sát — không cần giải thích</td></tr>
+<tr><td>Thứ tự lộn xộn</td><td>Trẻ tự thấy bất thường → tự sửa bằng cách thử lại</td></tr>
+</table>
+
+<h3>Cấu trúc vật lý</h3>
+<ul>
+  <li><strong>Texture Discs (×5):</strong> Hình trụ dẹt ⌀55mm × 18mm, bo tròn hoàn toàn, mặt dưới phẳng nhẹ để không lăn mất</li>
+  <li><strong>Rolling Ramp:</strong> 400 × 150 × 25mm, gỗ sồi, dốc 15°, 2 rãnh dẫn hướng nông (2mm), lip chặn 5mm ở mép dưới, chân silicone chống trượt</li>
+  <li><strong>Storage Tray:</strong> 350 × 80 × 15mm, gỗ beech, 5 hốc ⌀58mm — mục đích: cất giữ gọn (practical life skill)</li>
+</ul>
+
+<h3>Thẩm mỹ trung tính</h3>
+<table>
+<tr><th>Yếu tố</th><th>Quyết định</th></tr>
+<tr><td>Màu sắc</td><td>Chỉ màu gỗ tự nhiên — beech (honey) + oak (ấm hơn)</td></tr>
+<tr><td>Hình dáng</td><td>Đường cong mềm, tất cả bo tròn</td></tr>
+<tr><td>Trang trí</td><td>Không — vật liệu tự nói</td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- PHASE 4 -->
+<h2>5. Phase 4 — Hướng dẫn sử dụng & Quan sát</h2>
+<span class="phase-header">👁️ Creative Director</span>
+
+<h3>Hướng dẫn cho trẻ (qua bố mẹ)</h3>
+
+<h4>Bước 1: Chuẩn bị</h4>
+<p>Đặt Rolling Ramp trên sàn hoặc bàn thấp (ngang đầu gối trẻ). Storage Tray bên cạnh, 5 miếng xếp A→E.</p>
+
+<h4>Bước 2: Trình bày (Montessori Presentation)</h4>
+<ol>
+  <li>Ngồi BÊN PHẢI trẻ (không đối diện)</li>
+  <li>Lấy miếng A — chạm, cảm nhận — thả. Miếng lăn dài xuống đáy.</li>
+  <li>Lấy miếng E — cảm nhận — thả. Miếng dừng gần như ngay.</li>
+  <li>Trẻ tự nhiên sẽ muốn thử → lùi lại, nhường chỗ.</li>
+</ol>
+<p><strong>Không nói</strong> "con chạm thử đi" — trẻ tự bắt chước. <strong>Không giải thích</strong> — trẻ hiểu bằng mắt và tay.</p>
+
+<h3>Dấu hiệu phát triển</h3>
+<table>
+<tr><th>Giai đoạn</th><th>Trẻ làm gì</th><th>Ý nghĩa</th></tr>
+<tr><td>Tuần 1–2</td><td>Chạm, ngậm, ném, liếm</td><td>Thu thập dữ liệu xúc giác — bình thường</td></tr>
+<tr><td>Tuần 2–4</td><td>Thả miếng gỗ, phản ứng ngạc nhiên</td><td>Kết nối xúc giác + thị giác</td></tr>
+<tr><td>Tuần 4–8</td><td>Cố ý chọn miếng theo chủ đích</td><td>Hành động có kiểm soát</td></tr>
+<tr><td>Tháng 2–3</td><td>Xếp theo thứ tự A→E, phản ứng khi đảo</td><td>Internalize gradation — trực giác toán học</td></tr>
+<tr><td>Tháng 3+</td><td>Sáng tạo玩法 mới</td><td>Đã xong bài tập gốc → sẵn sàng trải nghiệm mới</td></tr>
+</table>
+
+<h3>Mẹo mở rộng</h3>
+<table>
+<tr><th>玩法</th><th>Mô tả</th><th>Kỹ năng</th></tr>
+<tr><td>Bịt mắt</td><td>Che mắt, chỉ chạm — đoán miếng nào</td><td>Xúc giác thuần túy</td></tr>
+<tr><td>Đổi bề mặt</td><td>Lăn trên thảm, kính, giấy nhám</td><td>Khám phá ma sát tương đối</td></tr>
+<tr><td>Kể chuyện</td><td>"Miếng này muốn lăn nhanh, miếng kia muốn nghỉ"</td><td>Ngôn ngữ + trí tưởng tượng</td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- PHASE 5 -->
+<h2>6. Phase 5 — Packaging & Unboxing Experience</h2>
+<span class="phase-header">📦 Packaging Designer</span>
+
+<h3>Triết lý đóng gói</h3>
+<div class="quote">"Mở hộp cũng là một phần của trải nghiệm học tập. Đồ chơi Montessori không bắt đầu khi trẻ chơi — nó bắt đầu khi hộp được mở."</div>
+
+<h3>Cấu trúc hộp</h3>
+<table>
+<tr><th>Bộ phận</th><th>Vật liệu</th><th>Kích thước</th></tr>
+<tr><td>Hộp ngoài</td><td>Carton sóng E, màu kraft tự nhiên</td><td>420 × 200 × 60mm</td></tr>
+<tr><td>Khay lót bên trong</td><td>Bìa cứng định hình (molded pulp)</td><td>Vừa khít từng bộ phận</td></tr>
+<tr><td>Band / đai hộp</td><td>Giấy tái chế, in offset</td><td>420 × 60mm</td></tr>
+<tr><td>Tờ hướng dẫn</td><td>Giấy tái chế 120gsm</td><td>A5, 4 trang</td></tr>
+</table>
+
+<h3>Trải nghiệm mở hộp (Unboxing Journey)</h3>
+
+<h4>Bước 1 — Ấn tượng đầu tiên</h4>
+<ul>
+  <li>Hộp kraft nâu, tối giản — không hình động vật, không màu sặc sỡ</li>
+  <li>Band giấy quấn quanh hộp: tên sản phẩm + tagline + logo nhỏ</li>
+  <li>Cảm giác cầm: nặng tay, chắc chắn →暗示 chất lượng</li>
+</ul>
+
+<h4>Bước 2 — Mở nắp</h4>
+<ul>
+  <li>Nắp hộp mở dạng sách (book-style opening) — không cần xé, không cần kéo mạnh</li>
+  <li>Bên trong: khay molded pulp ôm khít từng bộ phận — nhìn thấy ngay cấu trúc sản phẩm</li>
+  <li>Miếng gỗ A→E xếp từ trái sang phải — trẻ (và bố mẹ) ngay lập tức hiểu "có trật tự ở đây"</li>
+</ul>
+
+<h4>Bước 3 — Lấy ra</h4>
+<ul>
+  <li>Từng miếng gỗ nằm trong hốc riêng, dễ lấy bằng một tay</li>
+  <li>Rolling Ramp nằm dưới khay, bảo vệ bởi lớp bìa mỏng</li>
+  <li>Storage Tray nằm riêng — không chồng lên miếng gỗ</li>
+</ul>
+
+<h4>Bước 4 — Hướng dẫn</h4>
+<ul>
+  <li>Tờ hướng dẫn A5, 4 trang:
+    <ul>
+      <li>Trang 1: Lời chào + triết lý Montessori (ngắn gọn)</li>
+      <li>Trang 2: Hướng dẫn trình bày cho bố mẹ (có hình minh họa)</li>
+      <li>Trang 3: Bảng theo dõi phát triển (đánh dấu tích)</li>
+      <li>Trang 4: Mẹo mở rộng + thông tin bảo quản</li>
+    </ul>
+  </li>
+  <li>Không có hướng dẫn "cho trẻ" — trẻ học bằng cách quan sát bố mẹ</li>
+</ul>
+
+<h3>Thiết kế bền vững</h3>
+<table>
+<tr><th>Yếu tố</th><th>Quyết định</th></tr>
+<tr><td>Hộp</td><td>Carton tái chế 100%, không plastic, không foam</td></tr>
+<tr><td>In ấn</td><td>Mực đậu nành (soy ink), 1 màu nâu đen</td></tr>
+<tr><td>Khay lót</td><td>Molded pulp (bột giấy tái chế) — phân hủy hoàn toàn</td></tr>
+<tr><td>Band giấy</td><td>Giấy kraft tái chế, keo dán淀粉-based</td></tr>
+<tr><td>Tờ hướng dẫn</td><td>Giấy tái chế, không cán màng</td></tr>
+</table>
+
+<h3>Mở rộng: hộp trở thành bộ phận chơi</h3>
+<div class="highlight">
+<strong>Gợi ý:</strong> Khay molded pulp có thể giữ nguyên làm <strong>bộ xếp thứ tự bổ sung</strong> — trẻ có thể đặt miếng gỗ vào hốc theo thứ tự xúc giác, hoặc đảo ngược khay làm bề mặt lăn thử nghiệm. Hộp không phải rác — nó là phần mở rộng của trò chơi.
+</div>
+
+<div class="page-break"></div>
+
+<!-- DRAWINGS -->
+<h2>7. Bản vẽ kỹ thuật</h2>
+
+<div class="img-container">
+  <img src="dimensions.png" alt="Bản vẽ kích thước">
+  <div class="img-caption">Hình 3: Kích thước chi tiết — Texture Disc, Rolling Ramp, Storage Tray</div>
+</div>
+
+<div class="page-break"></div>
+
+<!-- SAFETY -->
+<h2>8. Tiêu chuẩn an toàn</h2>
+
+<div class="safety-box">
+  <h4>⚠️ An toàn là ưu tiên hàng đầu</h4>
+  <p>Mọi góc cạnh được bo tròn R ≥ 3mm. Không bộ phận nhỏ có thể nuốt. Không sơn, không hóa chất. Gỗ nguyên khối.</p>
+</div>
+
+<table>
+<tr><th>Tiêu chuẩn</th><th>Trạng thái</th><th>Chi tiết</th></tr>
+<tr><td>EN 71-1 (Cơ học)</td><td>✅</td><td>Không góc nhọn, không bộ phận nhỏ</td></tr>
+<tr><td>EN 71-2 (Cháy)</td><td>✅</td><td>Gỗ tự nhiên, không phủ hóa chất</td></tr>
+<tr><td>EN 71-3 (Hóa học)</td><td>✅</td><td>Không kim loại nặng, không formaldehyde</td></tr>
+<tr><td>ASTM F963</td><td>✅</td><td>Không bộ phận có thể nuốt</td></tr>
+<tr><td>CPSIA</td><td>✅</td><td>Không chứa chì, phthalates</td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- MAINTENANCE -->
+<h2>9. Bảo quản & Bền vững</h2>
+
+<table>
+<tr><th>Vấn đề</th><th>Giải pháp</th></tr>
+<tr><td>Trẻ ngậm / dính nước miếng</td><td>Lau bằng khăn ẩm, để khô tự nhiên</td></tr>
+<tr><td>Bẩn / ố</td><td>Chà nhẹ bằng baking soda + nước, lau khô</td></tr>
+<tr><td>Mòn bề mặt</td><td>Chà nhẹ + đánh dầu lại — gỗ beech rất bền</td></tr>
+<tr><td>Truyền lại</td><td>Vật liệu tự nhiên không xuống cấp — "một lần mua, nhiều đời dùng"</td></tr>
+</table>
+
+<div class="highlight">
+<strong>Tinh thần Montessori:</strong> Đồ chơi không phải sản phẩm tiêu dùng — nó là công cụ phát triển. Một bộ Smooth & Rough có thể phục vụ nhiều trẻ em qua nhiều năm, đúng với tinh thần tiết kiệm và tôn trọng thiên nhiên.
+</div>
+
+<div class="footer">
+  <p>SMOOTH & ROUGH · MT-TR-001 · Montessori Sensorial — Texture Series</p>
+  <p>"Let their hands discover what words cannot teach."</p>
+  <p>Đặc tả phiên bản 1.0 · 4+1 giai đoạn thiết kế</p>
+</div>
+
+</body>
+</html>

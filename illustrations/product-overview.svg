@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#faf8f5"/>
+  
+  <!-- Title -->
+  <text x="400" y="45" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#5a4a3a" text-anchor="middle">SMOOTH &amp; ROUGH — Sản phẩm hoàn chỉnh</text>
+  <text x="400" y="70" font-family="Georgia, serif" font-size="14" fill="#8a7a6a" text-anchor="middle">Bộ khám phá kết cấu bề mặt Montessori · 12–18 tháng</text>
+  
+  <!-- === STORAGE TRAY === -->
+  <text x="170" y="115" font-family="Georgia, serif" font-size="14" fill="#8a7a6a" text-anchor="middle">Storage Tray</text>
+  <rect x="40" y="125" rx="8" ry="8" width="260" height="55" fill="#e8d5b0" stroke="#c4a87a" stroke-width="1.5"/>
+  <!-- 5 hocks -->
+  <circle cx="76" cy="152" r="22" fill="#d4c4a0" stroke="#c4a87a" stroke-width="1"/>
+  <circle cx="132" cy="152" r="22" fill="#d4c4a0" stroke="#c4a87a" stroke-width="1"/>
+  <circle cx="188" cy="152" r="22" fill="#d4c4a0" stroke="#c4a87a" stroke-width="1"/>
+  <circle cx="244" cy="152" r="22" fill="#d4c4a0" stroke="#c4a87a" stroke-width="1"/>
+  <circle cx="274" cy="152" r="22" fill="#d4c4a0" stroke="#c4a87a" stroke-width="1"/>
+  
+  <!-- === 5 TEXTURE DISCS === -->
+  <!-- Disc A - Smoothest -->
+  <circle cx="76" cy="280" r="40" fill="#f0e0c0" stroke="#c4a87a" stroke-width="1.5"/>
+  <line x1="50" y1="260" x2="102" y2="260" stroke="#d4c4a0" stroke-width="0.5"/>
+  <line x1="50" y1="270" x2="102" y2="270" stroke="#d4c4a0" stroke-width="0.5"/>
+  <line x1="50" y1="280" x2="102" y2="280" stroke="#d4c4a0" stroke-width="0.5"/>
+  <line x1="50" y1="290" x2="102" y2="290" stroke="#d4c4a0" stroke-width="0.5"/>
+  <line x1="50" y1="300" x2="102" y2="300" stroke="#d4c4a0" stroke-width="0.5"/>
+  <text x="76" y="330" font-family="Arial, sans-serif" font-size="12" fill="#8a7a6a" text-anchor="middle">A · Cực mịn</text>
+  <text x="76" y="345" font-family="Arial, sans-serif" font-size="10" fill="#aaa" text-anchor="middle">400 grit</text>
+  
+  <!-- Disc B - Smooth -->
+  <circle cx="192" cy="280" r="40" fill="#ecc890" stroke="#c4a87a" stroke-width="1.5"/>
+  <path d="M155,265 Q170,260 185,265 Q200,270 215,265 Q229,260 229,265" fill="none" stroke="#c4a070" stroke-width="1"/>
+  <path d="M155,275 Q170,270 185,275 Q200,280 215,275 Q229,270 229,275" fill="none" stroke="#c4a070" stroke-width="1"/>
+  <path d="M155,285 Q170,280 185,285 Q200,290 215,285 Q229,280 229,285" fill="none" stroke="#c4a070" stroke-width="1"/>
+  <path d="M155,295 Q170,290 185,295 Q200,300 215,295 Q229,290 229,295" fill="none" stroke="#c4a070" stroke-width="1"/>
+  <text x="192" y="330" font-family="Arial, sans-serif" font-size="12" fill="#8a7a6a" text-anchor="middle">B · Mịn</text>
+  <text x="192" y="345" font-family="Arial, sans-serif" font-size="10" fill="#aaa" text-anchor="middle">220 grit</text>
+  
+  <!-- Disc C - Medium (wood grain) -->
+  <circle cx="308" cy="280" r="40" fill="#d4a860" stroke="#b89050" stroke-width="1.5"/>
+  <path d="M272,260 Q290,255 308,262 Q326,268 344,260" fill="none" stroke="#b89050" stroke-width="1.5"/>
+  <path d="M272,272 Q290,267 308,274 Q326,280 344,272" fill="none" stroke="#b89050" stroke-width="1.5"/>
+  <path d="M272,284 Q290,279 308,286 Q326,292 344,284" fill="none" stroke="#b89050" stroke-width="1.5"/>
+  <path d="M272,296 Q290,291 308,298 Q326,304 344,296" fill="none" stroke="#b89050" stroke-width="1.5"/>
+  <text x="308" y="330" font-family="Arial, sans-serif" font-size="12" fill="#8a7a6a" text-anchor="middle">C · Trung bình</text>
+  <text x="308" y="345" font-family="Arial, sans-serif" font-size="10" fill="#aaa" text-anchor="middle">Vân gỗ tự nhiên</text>
+  
+  <!-- Disc D - Rough -->
+  <circle cx="424" cy="280" r="40" fill="#c49040" stroke="#a07830" stroke-width="1.5"/>
+  <!-- rough texture lines -->
+  <line x1="390" y1="258" x2="458" y2="258" stroke="#a07830" stroke-width="2.5"/>
+  <line x1="388" y1="266" x2="460" y2="266" stroke="#a07830" stroke-width="2.5"/>
+  <line x1="390" y1="274" x2="458" y2="274" stroke="#a07830" stroke-width="2.5"/>
+  <line x1="388" y1="282" x2="460" y2="282" stroke="#a07830" stroke-width="2.5"/>
+  <line x1="390" y1="290" x2="458" y2="290" stroke="#a07830" stroke-width="2.5"/>
+  <line x1="388" y1="298" x2="460" y2="298" stroke="#a07830" stroke-width="2.5"/>
+  <line x1="390" y1="306" x2="458" y2="306" stroke="#a07830" stroke-width="2.5"/>
+  <text x="424" y="330" font-family="Arial, sans-serif" font-size="12" fill="#8a7a6a" text-anchor="middle">D · Thô</text>
+  <text x="424" y="345" font-family="Arial, sans-serif" font-size="10" fill="#aaa" text-anchor="middle">80 grit</text>
+  
+  <!-- Disc E - Roughest -->
+  <circle cx="540" cy="280" r="40" fill="#a07030" stroke="#805820" stroke-width="1.5"/>
+  <!-- deep carved grooves -->
+  <path d="M505,255 L575,255" stroke="#805820" stroke-width="3" stroke-linecap="round"/>
+  <path d="M508,263 L572,263" stroke="#805820" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M505,271 L575,271" stroke="#805820" stroke-width="3" stroke-linecap="round"/>
+  <path d="M508,279 L572,279" stroke="#805820" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M505,287 L575,287" stroke="#805820" stroke-width="3" stroke-linecap="round"/>
+  <path d="M508,295 L572,295" stroke="#805820" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M505,303 L575,303" stroke="#805820" stroke-width="3" stroke-linecap="round"/>
+  <text x="540" y="330" font-family="Arial, sans-serif" font-size="12" fill="#8a7a6a" text-anchor="middle">E · Cực nhám</text>
+  <text x="540" y="345" font-family="Arial, sans-serif" font-size="10" fill="#aaa" text-anchor="middle">Khắc rãnh nông</text>
+  
+  <!-- === ROLLING RAMP === -->
+  <text x="700" y="115" font-family="Georgia, serif" font-size="14" fill="#8a7a6a" text-anchor="middle">Rolling Ramp</text>
+  
+  <!-- Ramp body (perspective view) -->
+  <polygon points="620,130 780,130 780,320 620,320" fill="#d4b888" stroke="#b89860" stroke-width="2"/>
+  <!-- slope indication -->
+  <line x1="620" y1="130" x2="780" y2="130" stroke="#b89860" stroke-width="2.5"/>
+  <line x1="620" y1="320" x2="780" y2="320" stroke="#b89860" stroke-width="2.5"/>
+  
+  <!-- Guide grooves -->
+  <line x1="670" y1="135" x2="670" y2="315" stroke="#c4a870" stroke-width="1.5" stroke-dasharray="8,4"/>
+  <line x1="730" y1="135" x2="730" y2="315" stroke="#c4a870" stroke-width="1.5" stroke-dasharray="8,4"/>
+  
+  <!-- Lip at bottom -->
+  <rect x="618" y="315" width="164" height="8" rx="2" fill="#b89860" stroke="#a08050" stroke-width="1"/>
+  
+  <!-- Silicone feet -->
+  <ellipse cx="640" cy="330" rx="12" ry="5" fill="#666" opacity="0.5"/>
+  <ellipse cx="760" cy="330" rx="12" ry="5" fill="#666" opacity="0.5"/>
+  
+  <!-- 15° angle indicator -->
+  <path d="M620,320 L620,290" stroke="#e74c3c" stroke-width="1.5" fill="none"/>
+  <path d="M620,320 L645,316" stroke="#e74c3c" stroke-width="1.5" fill="none"/>
+  <text x="628" y="308" font-family="Arial, sans-serif" font-size="11" fill="#e74c3c">15°</text>
+  
+  <!-- Disc on ramp (illustrating rolling) -->
+  <circle cx="700" cy="180" r="25" fill="#f0e0c0" stroke="#c4a87a" stroke-width="1.5"/>
+  <text x="700" y="185" font-family="Arial, sans-serif" font-size="11" fill="#8a7a6a" text-anchor="middle">A</text>
+  <!-- motion arrow -->
+  <path d="M700,210 L700,280" stroke="#e74c3c" stroke-width="2" fill="none" marker-end="url(#arrowRed)"/>
+  <text x="715" y="250" font-family="Arial, sans-serif" font-size="10" fill="#e74c3c">lăn xa</text>
+  
+  <!-- Disc E stopped -->
+  <circle cx="700" cy="300" r="25" fill="#a07030" stroke="#805820" stroke-width="1.5"/>
+  <text x="700" y="305" font-family="Arial, sans-serif" font-size="11" fill="#fff" text-anchor="middle">E</text>
+  <text x="720" y="295" font-family="Arial, sans-serif" font-size="10" fill="#e74c3c">✕ dừng</text>
+  
+  <!-- Arrow marker -->
+  <defs>
+    <marker id="arrowRed" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6" fill="#e74c3c"/>
+    </marker>
+  </defs>
+  
+  <!-- === ANNOTATIONS === -->
+  <!-- Dimensions -->
+  <text x="400" y="400" font-family="Arial, sans-serif" font-size="12" fill="#aaa" text-anchor="middle">Kích thước: ⌀55mm × 18mm mỗi miếng · Ramp 400×150mm · Tray 350×80mm</text>
+  
+  <!-- Material label -->
+  <rect x="250" y="420" width="300" height="30" rx="15" fill="#f0e8d8" stroke="#d4c4a0" stroke-width="1"/>
+  <text x="400" y="440" font-family="Georgia, serif" font-size="13" fill="#8a7a6a" text-anchor="middle">🪵 100% Beechwood (FSC) · Linseed Oil · EN 71 Certified</text>
+  
+  <!-- Gradient scale bar -->
+  <text x="400" y="485" font-family="Arial, sans-serif" font-size="11" fill="#aaa" text-anchor="middle">Thang kết cấu xúc giác:</text>
+  <defs>
+    <linearGradient id="textureGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f0e0c0"/>
+      <stop offset="25%" style="stop-color:#ecc890"/>
+      <stop offset="50%" style="stop-color:#d4a860"/>
+      <stop offset="75%" style="stop-color:#c49040"/>
+      <stop offset="100%" style="stop-color:#a07030"/>
+    </linearGradient>
+  </defs>
+  <rect x="200" y="495" width="400" height="16" rx="8" fill="url(#textureGrad)" stroke="#c4a87a" stroke-width="1"/>
+  <text x="200" y="525" font-family="Arial, sans-serif" font-size="10" fill="#8a7a6a" text-anchor="start">Mịn</text>
+  <text x="600" y="525" font-family="Arial, sans-serif" font-size="10" fill="#8a7a6a" text-anchor="end">Nhám</text>
+  
+  <!-- Footer -->
+  <text x="400" y="570" font-family="Georgia, serif" font-size="14" fill="#c4a87a" text-anchor="middle" font-style="italic">"Let their hands discover what words cannot teach."</text>
+  <text x="400" y="590" font-family="Arial, sans-serif" font-size="10" fill="#ccc" text-anchor="middle">MT-TR-001 · Montessori Sensorial · Texture Series</text>
+</svg>
