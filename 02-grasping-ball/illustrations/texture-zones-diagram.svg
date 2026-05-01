@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf7f2"/>
+      <stop offset="100%" stop-color="#f0ebe3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="45" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#5a4a3a" font-weight="bold">Six Texture Zones</text>
+  <text x="400" y="70" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#8a7a6a">Each zone offers a distinct tactile experience on beechwood</text>
+  <!-- Unfolded sphere map - showing 6 zones laid flat -->
+  <rect x="100" y="100" width="600" height="380" rx="8" fill="white" stroke="#e0d8c8" stroke-width="1"/>
+  <!-- Zone 1: Smooth -->
+  <rect x="120" y="120" width="175" height="110" rx="6" fill="#e8dcc8" stroke="#c4a87a" stroke-width="1.5"/>
+  <text x="207" y="150" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#5a4a3a" font-weight="bold">Zone 1: Smooth</text>
+  <text x="207" y="172" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Polished beechwood</text>
+  <text x="207" y="190" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Soft, calming sensation</text>
+  <rect x="150" y="200" width="115" height="18" rx="9" fill="#d4b98a"/>
+  <!-- Zone 2: Dotted -->
+  <rect x="312" y="120" width="175" height="110" rx="6" fill="#e8dcc8" stroke="#c4a87a" stroke-width="1.5"/>
+  <text x="400" y="150" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#5a4a3a" font-weight="bold">Zone 2: Dotted</text>
+  <text x="400" y="172" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Raised hemispheres</text>
+  <text x="400" y="190" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Gentle point stimulation</text>
+  <!-- Dots pattern -->
+  <circle cx="370" cy="210" r="4" fill="#b8956a"/>
+  <circle cx="385" cy="210" r="4" fill="#b8956a"/>
+  <circle cx="400" cy="210" r="4" fill="#b8956a"/>
+  <circle cx="415" cy="210" r="4" fill="#b8956a"/>
+  <circle cx="430" cy="210" r="4" fill="#b8956a"/>
+  <circle cx="377" cy="222" r="4" fill="#b8956a"/>
+  <circle cx="392" cy="222" r="4" fill="#b8956a"/>
+  <circle cx="407" cy="222" r="4" fill="#b8956a"/>
+  <circle cx="422" cy="222" r="4" fill="#b8956a"/>
+  <!-- Zone 3: Ridged -->
+  <rect x="504" y="120" width="175" height="110" rx="6" fill="#e8dcc8" stroke="#c4a87a" stroke-width="1.5"/>
+  <text x="592" y="150" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#5a4a3a" font-weight="bold">Zone 3: Ridged</text>
+  <text x="592" y="172" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Carved parallel grooves</text>
+  <text x="592" y="190" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Directional awareness</text>
+  <line x1="545" y1="205" x2="640" y2="205" stroke="#b8956a" stroke-width="3"/>
+  <line x1="545" y1="212" x2="640" y2="212" stroke="#b8956a" stroke-width="3"/>
+  <line x1="545" y1="219" x2="640" y2="219" stroke="#b8956a" stroke-width="3"/>
+  <line x1="545" y1="226" x2="640" y2="226" stroke="#b8956a" stroke-width="3"/>
+  <!-- Zone 4: Crosshatch -->
+  <rect x="120" y="250" width="175" height="110" rx="6" fill="#e8dcc8" stroke="#c4a87a" stroke-width="1.5"/>
+  <text x="207" y="280" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#5a4a3a" font-weight="bold">Zone 4: Crosshatch</text>
+  <text x="207" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">X-pattern carving</text>
+  <text x="207" y="320" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Complex texture mapping</text>
+  <line x1="155" y1="335" x2="200" y2="350" stroke="#b8956a" stroke-width="2"/>
+  <line x1="200" y1="335" x2="155" y2="350" stroke="#b8956a" stroke-width="2"/>
+  <line x1="200" y1="335" x2="245" y2="350" stroke="#b8956a" stroke-width="2"/>
+  <line x1="245" y1="335" x2="200" y2="350" stroke="#b8956a" stroke-width="2"/>
+  <!-- Zone 5: Concentric -->
+  <rect x="312" y="250" width="175" height="110" rx="6" fill="#e8dcc8" stroke="#c4a87a" stroke-width="1.5"/>
+  <text x="400" y="280" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#5a4a3a" font-weight="bold">Zone 5: Concentric</text>
+  <text x="400" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Rings carved into surface</text>
+  <text x="400" y="320" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Circular motion awareness</text>
+  <circle cx="400" cy="345" r="18" fill="none" stroke="#b8956a" stroke-width="2"/>
+  <circle cx="400" cy="345" r="11" fill="none" stroke="#b8956a" stroke-width="2"/>
+  <circle cx="400" cy="345" r="4" fill="#b8956a"/>
+  <!-- Zone 6: Wavy -->
+  <rect x="504" y="250" width="175" height="110" rx="6" fill="#e8dcc8" stroke="#c4a87a" stroke-width="1.5"/>
+  <text x="592" y="280" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#5a4a3a" font-weight="bold">Zone 6: Wavy</text>
+  <text x="592" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Undulating surface</text>
+  <text x="592" y="320" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Rhythmic pressure feedback</text>
+  <path d="M545,340 Q565,330 585,340 Q605,350 625,340" fill="none" stroke="#b8956a" stroke-width="3"/>
+  <path d="M545,352 Q565,342 585,352 Q605,362 625,352" fill="none" stroke="#b8956a" stroke-width="3"/>
+  <!-- Legend -->
+  <rect x="120" y="385" width="559" height="80" rx="4" fill="#f5efe5"/>
+  <text x="400" y="410" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#5a4a3a" font-weight="bold">Texture Design Principles</text>
+  <text x="140" y="435" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">• All textures are carved/pressed — no glued additions (safety)</text>
+  <text x="140" y="453" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">• Graduated complexity: smooth → dotted → ridged → crosshatch → concentric → wavy</text>
+  <text x="400" y="580" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#ccc">TAY NHỎ — Texture Zones Specification</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf6ef"/>
+      <stop offset="100%" stop-color="#f0e8d8"/>
+    </linearGradient>
+    <pattern id="silkWeave" width="6" height="6" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="6" y2="6" stroke="#b0a080" stroke-width="0.3"/>
+      <line x1="6" y1="0" x2="0" y2="6" stroke="#b0a080" stroke-width="0.3"/>
+    </pattern>
+    <pattern id="cottonWeave" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" fill="#a09070" opacity="0.15"/>
+      <rect x="2" y="2" width="2" height="2" fill="#a09070" opacity="0.15"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+  <text x="400" y="45" text-anchor="middle" font-family="Georgia" font-size="26" fill="#5a4a3a" font-weight="bold">Texture Comparison</text>
+  <text x="400" y="70" text-anchor="middle" font-family="Georgia" font-size="14" fill="#8a7a6a" font-style="italic">Silk vs Cotton — Visual &amp; Tactile Contrast</text>
+  
+  <!-- Silk side -->
+  <rect x="60" y="100" width="320" height="400" rx="10" fill="#faf8f2" stroke="#e0d8c8" stroke-width="1.5"/>
+  <text x="220" y="135" text-anchor="middle" font-family="Georgia" font-size="20" fill="#5a4a3a" font-weight="bold">SILK</text>
+  <text x="220" y="155" text-anchor="middle" font-family="Georgia" font-size="12" fill="#8a7a6a">Semi-transparent · Smooth · Cool</text>
+  
+  <!-- Silk texture swatch -->
+  <rect x="100" y="175" width="240" height="120" rx="6" fill="#e8dcc4" opacity="0.6"/>
+  <rect x="100" y="175" width="240" height="120" rx="6" fill="url(#silkWeave)"/>
+  <!-- Object visible underneath silk -->
+  <circle cx="220" cy="235" r="25" fill="#c4a87a" opacity="0.4"/>
+  <text x="220" y="240" text-anchor="middle" font-family="Georgia" font-size="11" fill="#8a7a6a">?</text>
+  <text x="220" y="315" text-anchor="middle" font-family="Georgia" font-size="11" fill="#8a7a6a">↑ Object visible through silk</text>
+  
+  <!-- Silk properties -->
+  <rect x="90" y="340" width="260" height="140" rx="6" fill="#f5efe5"/>
+  <text x="220" y="365" text-anchor="middle" font-family="Georgia" font-size="13" fill="#5a4a3a" font-weight="bold">Properties</text>
+  <text x="110" y="390" font-family="Georgia" font-size="11" fill="#5a4a3a">• Light passes through</text>
+  <text x="110" y="410" font-family="Georgia" font-size="11" fill="#5a4a3a">• Child sees hidden object</text>
+  <text x="110" y="430" font-family="Georgia" font-size="11" fill="#5a4a3a">• Smooth, cool touch</text>
+  <text x="110" y="450" font-family="Georgia" font-size="11" fill="#5a4a3a">• Natural plant dyes</text>
+  <text x="110" y="470" font-family="Georgia" font-size="11" fill="#5a4a3a">• Builds gentle confidence</text>
+  
+  <!-- Cotton side -->
+  <rect x="420" y="100" width="320" height="400" rx="10" fill="#faf8f2" stroke="#e0d8c8" stroke-width="1.5"/>
+  <text x="580" y="135" text-anchor="middle" font-family="Georgia" font-size="20" fill="#5a4a3a" font-weight="bold">COTTON</text>
+  <text x="580" y="155" text-anchor="middle" font-family="Georgia" font-size="12" fill="#8a7a6a">Opaque · Soft · Warm</text>
+  
+  <!-- Cotton texture swatch -->
+  <rect x="460" y="175" width="240" height="120" rx="6" fill="#d8d0c0"/>
+  <rect x="460" y="175" width="240" height="120" rx="6" fill="url(#cottonWeave)"/>
+  <!-- Object hidden under cotton -->
+  <rect x="540" y="210" width="80" height="50" rx="4" fill="#c0b8a0" opacity="0.6"/>
+  <text x="580" y="240" text-anchor="middle" font-family="Georgia" font-size="14" fill="#8a7a6a">✗</text>
+  <text x="580" y="315" text-anchor="middle" font-family="Georgia" font-size="11" fill="#8a7a6a">↑ Object hidden — fully opaque</text>
+  
+  <!-- Cotton properties -->
+  <rect x="450" y="340" width="260" height="140" rx="6" fill="#f5efe5"/>
+  <text x="580" y="365" text-anchor="middle" font-family="Georgia" font-size="13" fill="#5a4a3a" font-weight="bold">Properties</text>
+  <text x="470" y="390" font-family="Georgia" font-size="11" fill="#5a4a3a">• No light passes through</text>
+  <text x="470" y="410" font-family="Georgia" font-size="11" fill="#5a4a3a">• Object completely hidden</text>
+  <text x="470" y="430" font-family="Georgia" font-size="11" fill="#5a4a3a">• Soft, warm touch</text>
+  <text x="470" y="450" font-family="Georgia" font-size="11" fill="#5a4a3a">• Natural plant dyes</text>
+  <text x="470" y="470" font-family="Georgia" font-size="11" fill="#5a4a3a">• Builds object permanence</text>
+  
+  <!-- Center divider -->
+  <line x1="400" y1="110" x2="400" y2="490" stroke="#c4a87a" stroke-width="2" stroke-dasharray="6,4"/>
+  
+  <!-- Bottom insight -->
+  <rect x="60" y="520" width="680" height="55" rx="6" fill="#5a4a3a"/>
+  <text x="400" y="545" text-anchor="middle" font-family="Georgia" font-size="13" fill="#f5efe5">Error Control: Child learns "silk = I can see it" vs "cotton = it's hidden"</text>
+  <text x="400" y="565" text-anchor="middle" font-family="Georgia" font-size="11" fill="#c4a87a">Natural material contrast teaches cause &amp; effect without adult instruction</text>
+</svg>

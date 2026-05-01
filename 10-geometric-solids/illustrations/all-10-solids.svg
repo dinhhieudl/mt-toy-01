@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#faf6f0"/>
+  
+  <!-- Title -->
+  <text x="400" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#5a4a3a" font-weight="bold">The 10 Geometric Solids</text>
+  <text x="400" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#8a7a6a">Beechwood · 40-60mm · Natural finish with subtle grain</text>
+  
+  <!-- Row 1: 5 solids -->
+  <!-- 1. Sphere -->
+  <g transform="translate(80, 120)">
+    <circle cx="50" cy="50" r="40" fill="#e8ddd0" stroke="#a09080" stroke-width="2"/>
+    <ellipse cx="40" cy="38" rx="12" ry="8" fill="#f0e8dc" opacity="0.5"/>
+    <circle cx="50" cy="50" r="40" fill="none" stroke="#c4b8a8" stroke-width="0.5" stroke-dasharray="2,3"/>
+    <text x="50" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5a4a3a" font-weight="bold">1. Sphere</text>
+    <text x="50" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Cầu · Ø50mm</text>
+    <text x="50" y="133" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#aaa">No edges, no vertices</text>
+  </g>
+  
+  <!-- 2. Cube -->
+  <g transform="translate(230, 120)">
+    <rect x="10" y="10" width="70" height="70" fill="#e8ddd0" stroke="#a09080" stroke-width="2"/>
+    <rect x="14" y="14" width="62" height="62" fill="#f0e8dc" opacity="0.3"/>
+    <line x1="10" y1="10" x2="25" y2="0" stroke="#a09080" stroke-width="1.5"/>
+    <line x1="80" y1="10" x2="95" y2="0" stroke="#a09080" stroke-width="1.5"/>
+    <line x1="80" y1="80" x2="95" y2="70" stroke="#a09080" stroke-width="1.5"/>
+    <line x1="25" y1="0" x2="95" y2="0" stroke="#a09080" stroke-width="1.5"/>
+    <line x1="95" y1="0" x2="95" y2="70" stroke="#a09080" stroke-width="1.5"/>
+    <text x="50" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5a4a3a" font-weight="bold">2. Cube</text>
+    <text x="50" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Lập phương · 50mm</text>
+    <text x="50" y="133" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#aaa">6 faces, 12 edges, 8 vertices</text>
+  </g>
+  
+  <!-- 3. Cylinder -->
+  <g transform="translate(380, 120)">
+    <rect x="15" y="15" width="60" height="65" rx="2" fill="#e8ddd0" stroke="#a09080" stroke-width="2"/>
+    <ellipse cx="45" cy="15" rx="30" ry="10" fill="#f0e8dc" stroke="#a09080" stroke-width="1.5"/>
+    <text x="45" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5a4a3a" font-weight="bold">3. Cylinder</text>
+    <text x="45" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Trụ tròn · Ø45×60mm</text>
+    <text x="45" y="133" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#aaa">2 circular faces, 1 curved</text>
+  </g>
+  
+  <!-- 4. Cone -->
+  <g transform="translate(530, 120)">
+    <polygon points="45,8 80,80 10,80" fill="#e8ddd0" stroke="#a09080" stroke-width="2"/>
+    <ellipse cx="45" cy="80" rx="35" ry="8" fill="#ddd0c0" stroke="#a09080" stroke-width="1"/>
+    <text x="45" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5a4a3a" font-weight="bold">4. Cone</text>
+    <text x="45" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Nón · Ø50×60mm</text>
+    <text x="45" y="133" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#aaa">1 vertex, 1 circular base</text>
+  </g>
+  
+  <!-- 5. Ellipsoid -->
+  <g transform="translate(680, 120)">
+    <ellipse cx="45" cy="45" rx="38" ry="28" fill="#e8ddd0" stroke="#a09080" stroke-width="2"/>
+    <ellipse cx="38" cy="38" rx="10" ry="6" fill="#f0e8dc" opacity="0.5"/>
+    <text x="45" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5a4a3a" font-weight="bold">5. Ellipsoid</text>
+    <text x="45" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Elipxoit · 50×38mm</text>
+    <text x="45" y="133" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#aaa">Elongated sphere</text>
+  </g>
+  
+  <!-- Row 2: 5 solids -->
+  <!-- 6. Triangular Prism -->
+  <g transform="translate(80, 300)">
+    <polygon points="10,70 45,10 80,70" fill="#e8ddd0" stroke="#a09080" stroke-width="2"/>
+    <rect x="10" y="70" width="70" height="30" fill="#ddd0c0" stroke="#a09080" stroke-width="1.5"/>
+    <line x1="45" y1="10" x2="45" y2="40" stroke="#a09080" stroke-width="1"/>
+    <text x="45" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5a4a3a" font-weight="bold">6. Tri. Prism</text>
+    <text x="45" y="135" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Lăng trụ tam giác</text>
+    <text x="45" y="148" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#aaa">5 faces, 9 edges</text>
+  </g>
+  
+  <!-- 7. Rectangular Prism -->
+  <g transform="translate(230, 300)">
+    <rect x="10" y="20" width="70" height="55" fill="#e8ddd0" stroke="#a09080" stroke-width="2"/>
+    <rect x="15" y="10" width="60" height="15" fill="#f0e8dc" stroke="#a09080" stroke-width="1"/>
+    <line x1="70" y1="20" x2="80" y2="10" stroke="#a09080" stroke-width="1.5"/>
+    <line x1="80" y1="10" x2="80" y2="65" stroke="#a09080" stroke-width="1"/>
+    <line x1="80" y1="25" x2="80" y2="75" stroke="#a09080" stroke-width="0.5"/>
+    <text x="45" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5a4a3a" font-weight="bold">7. Rec. Prism</text>
+    <text x="45" y="115" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Lăng trụ chữ nhật</text>
+    <text x="45" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#aaa">60×45×35mm</text>
+  </g>
+  
+  <!-- 8. Triangular Pyramid -->
+  <g transform="translate(380, 300)">
+    <polygon points="45,10 15,75 75,75" fill="#e8ddd0" stroke="#a09080" stroke-width="2"/>
+    <line x1="45" y1="10" x2="45" y2="75" stroke="#a09080" stroke-width="1"/>
+    <polygon points="45,10 75,75 60,55" fill="#f0e8dc" opacity="0.3" stroke="#a09080" stroke-width="0.5"/>
+    <text x="45" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5a4a3a" font-weight="bold">8. Tri. Pyramid</text>
+    <text x="45" y="115" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Tứ diện đều</text>
+    <text x="45" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#aaa">4 triangular faces</text>
+  </g>
+  
+  <!-- 9. Square Pyramid -->
+  <g transform="translate(530, 300)">
+    <polygon points="45,10 10,75 80,75" fill="#e8ddd0" stroke="#a09080" stroke-width="2"/>
+    <rect x="10" y="75" width="70" height="8" fill="#ddd0c0" stroke="#a09080" stroke-width="1"/>
+    <polygon points="45,10 80,75 65,60" fill="#f0e8dc" opacity="0.3" stroke="#a09080" stroke-width="0.5"/>
+    <text x="45" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5a4a3a" font-weight="bold">9. Sq. Pyramid</text>
+    <text x="45" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Tứ giác đáy vuông</text>
+    <text x="45" y="133" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#aaa">5 faces, 8 edges</text>
+  </g>
+  
+  <!-- 10. Ovoid -->
+  <g transform="translate(680, 300)">
+    <ellipse cx="45" cy="45" rx="30" ry="40" fill="#e8ddd0" stroke="#a09080" stroke-width="2"/>
+    <ellipse cx="38" cy="35" rx="8" ry="6" fill="#f0e8dc" opacity="0.5"/>
+    <text x="45" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5a4a3a" font-weight="bold">10. Ovoid</text>
+    <text x="45" y="115" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Hình trứng · 40×50mm</text>
+    <text x="45" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#aaa">Egg-shaped, asymmetrical</text>
+  </g>
+  
+  <!-- Bottom note -->
+  <text x="400" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#5a4a3a" font-weight="bold">Material: Natural Beechwood</text>
+  <text x="400" y="520" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#8a7a6a">Smooth sanded · Non-toxic finish · Visible wood grain for tactile feedback</text>
+  <text x="400" y="545" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c4a87a">Each solid is sized 40-60mm for comfortable small-hand grip</text>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf7f2"/>
+      <stop offset="100%" stop-color="#f0ebe3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="45" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#5a4a3a" font-weight="bold">Developmental Sequence</text>
+  <text x="400" y="70" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#8a7a6a">How babies discover object permanence through repeated play</text>
+  <!-- Stage 1 -->
+  <rect x="30" y="95" width="230" height="195" rx="8" fill="white" stroke="#e0d8c8" stroke-width="1"/>
+  <circle cx="75" cy="120" r="18" fill="#c4a87a"/>
+  <text x="75" y="125" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="white" font-weight="bold">1</text>
+  <text x="105" y="125" font-family="Georgia,serif" font-size="14" fill="#5a4a3a" font-weight="bold">Curiosity</text>
+  <text x="105" y="143" font-family="Georgia,serif" font-size="10" fill="#8a7a6a">~6 months</text>
+  <!-- Baby sees ball on box -->
+  <rect x="80" y="180" width="100" height="60" rx="3" fill="#d4a96a" stroke="#b8956a" stroke-width="1.5"/>
+  <circle cx="130" cy="170" r="14" fill="#d4a96a" stroke="#b8956a" stroke-width="1.5"/>
+  <!-- Baby face looking -->
+  <circle cx="175" cy="175" r="18" fill="#f0d5b8"/>
+  <circle cx="170" cy="170" r="2.5" fill="#333"/>
+  <circle cx="180" cy="170" r="2.5" fill="#333"/>
+  <path d="M170,182 Q175,187 180,182" fill="none" stroke="#c0836e" stroke-width="1"/>
+  <text x="145" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#5a4a3a">Baby sees ball on top of box</text>
+  <text x="145" y="275" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#8a7a6a">Reaches for ball with interest</text>
+  <!-- Stage 2 -->
+  <rect x="285" y="95" width="230" height="195" rx="8" fill="white" stroke="#e0d8c8" stroke-width="1"/>
+  <circle cx="330" cy="120" r="18" fill="#c4a87a"/>
+  <text x="330" y="125" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="white" font-weight="bold">2</text>
+  <text x="360" y="125" font-family="Georgia,serif" font-size="14" fill="#5a4a3a" font-weight="bold">Surprise</text>
+  <text x="360" y="143" font-family="Georgia,serif" font-size="10" fill="#8a7a6a">~7 months</text>
+  <!-- Ball dropping in hole -->
+  <rect x="330" y="180" width="100" height="60" rx="3" fill="#d4a96a" stroke="#b8956a" stroke-width="1.5"/>
+  <ellipse cx="380" cy="185" rx="14" ry="6" fill="#8a6a3a"/>
+  <circle cx="380" cy="195" r="10" fill="#d4a96a" stroke="#b8956a" stroke-width="1" opacity="0.7"/>
+  <!-- Baby face surprised -->
+  <circle cx="425" cy="175" r="18" fill="#f0d5b8"/>
+  <circle cx="420" cy="168" r="3" fill="#333"/>
+  <circle cx="430" cy="168" r="3" fill="#333"/>
+  <ellipse cx="425" cy="183" rx="4" ry="3" fill="#c0836e"/>
+  <text x="400" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#5a4a3a">Ball drops — disappears!</text>
+  <text x="400" y="275" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#8a7a6a">Baby looks at hole, confused</text>
+  <!-- Stage 3 -->
+  <rect x="540" y="95" width="230" height="195" rx="8" fill="white" stroke="#e0d8c8" stroke-width="1"/>
+  <circle cx="585" cy="120" r="18" fill="#c4a87a"/>
+  <text x="585" y="125" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="white" font-weight="bold">3</text>
+  <text x="615" y="125" font-family="Georgia,serif" font-size="14" fill="#5a4a3a" font-weight="bold">Discovery</text>
+  <text x="615" y="143" font-family="Georgia,serif" font-size="10" fill="#8a7a6a">~7-8 months</text>
+  <!-- Ball in tray -->
+  <rect x="585" y="220" width="100" height="15" rx="2" fill="#c4a27a" stroke="#b8956a" stroke-width="1"/>
+  <circle cx="635" cy="215" r="12" fill="#d4a96a" stroke="#b8956a" stroke-width="1.5"/>
+  <!-- Baby face delighted -->
+  <circle cx="680" cy="200" r="18" fill="#f0d5b8"/>
+  <circle cx="675" cy="194" r="2.5" fill="#333"/>
+  <circle cx="685" cy="194" r="2.5" fill="#333"/>
+  <path d="M672,208 Q680,216 688,208" fill="none" stroke="#c0836e" stroke-width="1.5"/>
+  <text x="655" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#5a4a3a">Ball reappears in tray!</text>
+  <text x="655" y="275" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#8a7a6a">Joy! Baby retrieves ball</text>
+  <!-- Stage 4 -->
+  <rect x="155" y="320" width="230" height="195" rx="8" fill="white" stroke="#e0d8c8" stroke-width="1"/>
+  <circle cx="200" cy="345" r="18" fill="#c4a87a"/>
+  <text x="200" y="350" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="white" font-weight="bold">4</text>
+  <text x="230" y="350" font-family="Georgia,serif" font-size="14" fill="#5a4a3a" font-weight="bold">Repetition</text>
+  <text x="230" y="368" font-family="Georgia,serif" font-size="10" fill="#8a7a6a">~8 months</text>
+  <!-- Multiple arrows showing repetition -->
+  <path d="M220,400 Q250,390 270,400" fill="none" stroke="#c4a87a" stroke-width="2"/>
+  <path d="M220,415 Q250,405 270,415" fill="none" stroke="#c4a87a" stroke-width="2"/>
+  <path d="M220,430 Q250,420 270,430" fill="none" stroke="#c4a87a" stroke-width="2"/>
+  <circle cx="210" cy="410" r="10" fill="#d4a96a" stroke="#b8956a" stroke-width="1"/>
+  <circle cx="280" cy="410" r="10" fill="#d4a96a" stroke="#b8956a" stroke-width="1"/>
+  <text x="270" y="460" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#5a4a3a">Baby drops ball again and again</text>
+  <text x="270" y="475" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#8a7a6a">Repetition solidifies understanding</text>
+  <!-- Stage 5 -->
+  <rect x="415" y="320" width="230" height="195" rx="8" fill="white" stroke="#e0d8c8" stroke-width="1"/>
+  <circle cx="460" cy="345" r="18" fill="#c4a87a"/>
+  <text x="460" y="350" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="white" font-weight="bold">5</text>
+  <text x="490" y="350" font-family="Georgia,serif" font-size="14" fill="#5a4a3a" font-weight="bold">Mastery</text>
+  <text x="490" y="368" font-family="Georgia,serif" font-size="10" fill="#8a7a6a">~9 months</text>
+  <!-- Baby confidently dropping -->
+  <rect x="465" y="400" width="100" height="60" rx="3" fill="#d4a96a" stroke="#b8956a" stroke-width="1.5"/>
+  <ellipse cx="515" cy="405" rx="14" ry="6" fill="#8a6a3a"/>
+  <!-- Confident face -->
+  <circle cx="440" cy="410" r="18" fill="#f0d5b8"/>
+  <circle cx="435" cy="404" r="2.5" fill="#333"/>
+  <circle cx="445" cy="404" r="2.5" fill="#333"/>
+  <path d="M433,418 Q440,424 447,418" fill="none" stroke="#c0836e" stroke-width="1.5"/>
+  <text x="530" y="475" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#5a4a3a">Expects ball to reappear</text>
+  <text x="530" y="490" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#8a7a6a">Looks at tray before ball arrives</text>
+  <!-- Key insight -->
+  <rect x="200" y="530" width="400" height="40" rx="6" fill="#f5efe5" stroke="#c4a87a" stroke-width="1"/>
+  <text x="400" y="555" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#5a4a3a" font-style="italic">"The child who understands object permanence knows: things exist even unseen."</text>
+  <text x="400" y="590" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#ccc">BÍ MẬT — Developmental Sequence</text>
+</svg>

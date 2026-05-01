@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf6ef"/>
+      <stop offset="100%" stop-color="#f0e8d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+  <text x="400" y="40" text-anchor="middle" font-family="Georgia" font-size="26" fill="#5a4a3a" font-weight="bold">Color Gradation System</text>
+  <text x="400" y="65" text-anchor="middle" font-family="Georgia" font-size="13" fill="#8a7a6a" font-style="italic">Primary → Secondary → Shades — Progressive color learning</text>
+  
+  <!-- Primary Colors Row -->
+  <text x="60" y="115" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">PRIMARY</text>
+  
+  <!-- Red gradation -->
+  <g transform="translate(60, 130)">
+    <text x="0" y="0" font-family="Georgia" font-size="11" fill="#5a4a3a">Red</text>
+    <rect x="0" y="10" width="60" height="30" rx="3" fill="#cc3333"/>
+    <text x="70" y="30" font-family="Georgia" font-size="10" fill="#8a7a6a">→</text>
+    <rect x="85" y="10" width="60" height="30" rx="3" fill="#e85555"/>
+    <text x="155" y="30" font-family="Georgia" font-size="10" fill="#8a7a6a">→</text>
+    <rect x="170" y="10" width="60" height="30" rx="3" fill="#f08888"/>
+    <text x="0" y="55" font-family="Georgia" font-size="9" fill="#8a7a6a">Dark</text>
+    <text x="85" y="55" font-family="Georgia" font-size="9" fill="#8a7a6a">Medium</text>
+    <text x="170" y="55" font-family="Georgia" font-size="9" fill="#8a7a6a">Light</text>
+  </g>
+  
+  <!-- Blue gradation -->
+  <g transform="translate(320, 130)">
+    <text x="0" y="0" font-family="Georgia" font-size="11" fill="#5a4a3a">Blue</text>
+    <rect x="0" y="10" width="60" height="30" rx="3" fill="#3355aa"/>
+    <text x="70" y="30" font-family="Georgia" font-size="10" fill="#8a7a6a">→</text>
+    <rect x="85" y="10" width="60" height="30" rx="3" fill="#5577cc"/>
+    <text x="155" y="30" font-family="Georgia" font-size="10" fill="#8a7a6a">→</text>
+    <rect x="170" y="10" width="60" height="30" rx="3" fill="#8899dd"/>
+    <text x="0" y="55" font-family="Georgia" font-size="9" fill="#8a7a6a">Dark</text>
+    <text x="85" y="55" font-family="Georgia" font-size="9" fill="#8a7a6a">Medium</text>
+    <text x="170" y="55" font-family="Georgia" font-size="9" fill="#8a7a6a">Light</text>
+  </g>
+  
+  <!-- Yellow gradation -->
+  <g transform="translate(580, 130)">
+    <text x="0" y="0" font-family="Georgia" font-size="11" fill="#5a4a3a">Yellow</text>
+    <rect x="0" y="10" width="60" height="30" rx="3" fill="#ddaa22"/>
+    <text x="70" y="30" font-family="Georgia" font-size="10" fill="#8a7a6a">→</text>
+    <rect x="85" y="10" width="60" height="30" rx="3" fill="#eebb44"/>
+    <text x="155" y="30" font-family="Georgia" font-size="10" fill="#8a7a6a">→</text>
+    <rect x="170" y="10" width="60" height="30" rx="3" fill="#f5dd88"/>
+    <text x="0" y="55" font-family="Georgia" font-size="9" fill="#8a7a6a">Dark</text>
+    <text x="85" y="55" font-family="Georgia" font-size="9" fill="#8a7a6a">Medium</text>
+    <text x="170" y="55" font-family="Georgia" font-size="9" fill="#8a7a6a">Light</text>
+  </g>
+  
+  <!-- Secondary Colors Row -->
+  <text x="60" y="250" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">SECONDARY</text>
+  
+  <!-- Mixing arrows -->
+  <g transform="translate(60, 265)">
+    <text x="0" y="0" font-family="Georgia" font-size="11" fill="#5a4a3a">Green (Blue + Yellow)</text>
+    <rect x="0" y="10" width="60" height="30" rx="3" fill="#338844"/>
+    <text x="70" y="30" font-family="Georgia" font-size="10" fill="#8a7a6a">→</text>
+    <rect x="85" y="10" width="60" height="30" rx="3" fill="#55aa66"/>
+    <text x="155" y="30" font-family="Georgia" font-size="10" fill="#8a7a6a">→</text>
+    <rect x="170" y="10" width="60" height="30" rx="3" fill="#88cc99"/>
+    <!-- Mix indicator -->
+    <circle cx="255" cy="25" r="10" fill="#3355aa" opacity="0.5"/>
+    <circle cx="270" cy="25" r="10" fill="#ddaa22" opacity="0.5"/>
+    <text x="263" y="30" text-anchor="middle" font-family="Georgia" font-size="10" fill="#5a4a3a">+</text>
+  </g>
+  
+  <g transform="translate(320, 265)">
+    <text x="0" y="0" font-family="Georgia" font-size="11" fill="#5a4a3a">Orange (Red + Yellow)</text>
+    <rect x="0" y="10" width="60" height="30" rx="3" fill="#dd6622"/>
+    <text x="70" y="30" font-family="Georgia" font-size="10" fill="#8a7a6a">→</text>
+    <rect x="85" y="10" width="60" height="30" rx="3" fill="#ee8844"/>
+    <text x="155" y="30" font-family="Georgia" font-size="10" fill="#8a7a6a">→</text>
+    <rect x="170" y="10" width="60" height="30" rx="3" fill="#f5aa77"/>
+    <circle cx="255" cy="25" r="10" fill="#cc3333" opacity="0.5"/>
+    <circle cx="270" cy="25" r="10" fill="#ddaa22" opacity="0.5"/>
+    <text x="263" y="30" text-anchor="middle" font-family="Georgia" font-size="10" fill="#5a4a3a">+</text>
+  </g>
+  
+  <g transform="translate(580, 265)">
+    <text x="0" y="0" font-family="Georgia" font-size="11" fill="#5a4a3a">Purple (Red + Blue)</text>
+    <rect x="0" y="10" width="60" height="30" rx="3" fill="#7733aa"/>
+    <text x="70" y="30" font-family="Georgia" font-size="10" fill="#8a7a6a">→</text>
+    <rect x="85" y="10" width="60" height="30" rx="3" fill="#9955cc"/>
+    <text x="155" y="30" font-family="Georgia" font-size="10" fill="#8a7a6a">→</text>
+    <rect x="170" y="10" width="60" height="30" rx="3" fill="#bb88dd"/>
+    <circle cx="255" cy="25" r="10" fill="#cc3333" opacity="0.5"/>
+    <circle cx="270" cy="25" r="10" fill="#3355aa" opacity="0.5"/>
+    <text x="263" y="30" text-anchor="middle" font-family="Georgia" font-size="10" fill="#5a4a3a">+</text>
+  </g>
+  
+  <!-- Shades Row -->
+  <text x="60" y="385" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">SHADES (B&amp;W)</text>
+  
+  <g transform="translate(60, 400)">
+    <rect x="0" y="0" width="80" height="40" rx="3" fill="#ffffff" stroke="#cccccc" stroke-width="1"/>
+    <rect x="90" y="0" width="80" height="40" rx="3" fill="#dddddd" stroke="#bbbbbb" stroke-width="1"/>
+    <rect x="180" y="0" width="80" height="40" rx="3" fill="#bbbbbb" stroke="#999999" stroke-width="1"/>
+    <rect x="270" y="0" width="80" height="40" rx="3" fill="#999999" stroke="#777777" stroke-width="1"/>
+    <rect x="360" y="0" width="80" height="40" rx="3" fill="#666666" stroke="#555555" stroke-width="1"/>
+    <rect x="450" y="0" width="80" height="40" rx="3" fill="#333333" stroke="#222222" stroke-width="1"/>
+    <text x="40" y="60" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">White</text>
+    <text x="130" y="60" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">Lt.Gray</text>
+    <text x="220" y="60" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">Gray</text>
+    <text x="310" y="60" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">Dk.Gray</text>
+    <text x="400" y="60" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">Charcoal</text>
+    <text x="490" y="60" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">Black</text>
+  </g>
+  
+  <!-- Learning progression -->
+  <rect x="60" y="490" width="680" height="80" rx="8" fill="#5a4a3a"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Georgia" font-size="14" fill="#f5efe5" font-weight="bold">Learning Progression</text>
+  <text x="150" y="550" font-family="Georgia" font-size="11" fill="#c4a87a">1. Name primary colors</text>
+  <text x="380" y="550" font-family="Georgia" font-size="11" fill="#c4a87a">2. Match secondary to primaries</text>
+  <text x="610" y="550" font-family="Georgia" font-size="11" fill="#c4a87a">3. Arrange shades light→dark</text>
+</svg>

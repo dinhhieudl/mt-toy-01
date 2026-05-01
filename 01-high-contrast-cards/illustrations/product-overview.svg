@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf7f2"/>
+      <stop offset="100%" stop-color="#f0ebe3"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="2" dy="3" stdDeviation="4" flood-color="#00000020"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Title -->
+  <text x="400" y="50" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#5a4a3a" font-weight="bold">ĐẦU ĐỜI — First Light</text>
+  <text x="400" y="78" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8a7a6a" font-style="italic">High Contrast Cards · Product Overview</text>
+  <!-- Wooden stand -->
+  <rect x="310" y="420" width="180" height="16" rx="3" fill="#c4a27a" filter="url(#shadow)"/>
+  <rect x="340" y="400" width="6" height="25" fill="#b8956a"/>
+  <rect x="454" y="400" width="6" height="25" fill="#b8956a"/>
+  <!-- Cards displayed on stand -->
+  <!-- Card 1 - Circle pattern -->
+  <rect x="140" y="130" width="140" height="170" rx="5" fill="white" stroke="#333" stroke-width="2" filter="url(#shadow)"/>
+  <circle cx="210" cy="215" r="45" fill="none" stroke="#222" stroke-width="8"/>
+  <text x="210" y="320" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Card 1 · Circle</text>
+  <!-- Card 2 - Stripes -->
+  <rect x="230" y="120" width="140" height="170" rx="5" fill="white" stroke="#333" stroke-width="2" filter="url(#shadow)"/>
+  <line x1="250" y1="145" x2="350" y2="145" stroke="#222" stroke-width="6"/>
+  <line x1="250" y1="165" x2="350" y2="165" stroke="#222" stroke-width="6"/>
+  <line x1="250" y1="185" x2="350" y2="185" stroke="#222" stroke-width="6"/>
+  <line x1="250" y1="205" x2="350" y2="205" stroke="#222" stroke-width="6"/>
+  <line x1="250" y1="225" x2="350" y2="225" stroke="#222" stroke-width="6"/>
+  <line x1="250" y1="245" x2="350" y2="245" stroke="#222" stroke-width="6"/>
+  <line x1="250" y1="265" x2="350" y2="265" stroke="#222" stroke-width="6"/>
+  <text x="300" y="310" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Card 2 · Stripes</text>
+  <!-- Card 3 - Checkerboard -->
+  <rect x="330" y="130" width="140" height="170" rx="5" fill="white" stroke="#333" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="350" y="150" width="20" height="20" fill="#222"/>
+  <rect x="390" y="150" width="20" height="20" fill="#222"/>
+  <rect x="370" y="170" width="20" height="20" fill="#222"/>
+  <rect x="410" y="170" width="20" height="20" fill="#222"/>
+  <rect x="350" y="190" width="20" height="20" fill="#222"/>
+  <rect x="390" y="190" width="20" height="20" fill="#222"/>
+  <rect x="370" y="210" width="20" height="20" fill="#222"/>
+  <rect x="410" y="210" width="20" height="20" fill="#222"/>
+  <rect x="350" y="230" width="20" height="20" fill="#222"/>
+  <rect x="390" y="230" width="20" height="20" fill="#222"/>
+  <rect x="370" y="250" width="20" height="20" fill="#222"/>
+  <rect x="410" y="250" width="20" height="20" fill="#222"/>
+  <text x="400" y="320" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Card 3 · Checkerboard</text>
+  <!-- Card 4 - Bullseye -->
+  <rect x="430" y="120" width="140" height="170" rx="5" fill="white" stroke="#333" stroke-width="2" filter="url(#shadow)"/>
+  <circle cx="500" cy="205" r="50" fill="none" stroke="#222" stroke-width="6"/>
+  <circle cx="500" cy="205" r="33" fill="none" stroke="#222" stroke-width="6"/>
+  <circle cx="500" cy="205" r="16" fill="#222"/>
+  <text x="500" y="310" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Card 4 · Bullseye</text>
+  <!-- Card 5 - Zigzag -->
+  <rect x="530" y="130" width="140" height="170" rx="5" fill="white" stroke="#333" stroke-width="2" filter="url(#shadow)"/>
+  <polyline points="550,155 570,175 590,155 610,175 630,155 650,175" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+  <polyline points="550,185 570,205 590,185 610,205 630,185 650,205" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+  <polyline points="550,215 570,235 590,215 610,235 630,215 650,235" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+  <polyline points="550,245 570,265 590,245 610,265 630,245 650,265" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+  <text x="600" y="320" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Card 5 · Zigzag</text>
+  <!-- Info box -->
+  <rect x="140" y="360" width="530" height="40" rx="4" fill="#f5efe5"/>
+  <text x="405" y="385" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#5a4a3a">5 patterns × 2 levels = 10 cards · 140×140mm · 2mm FSC cardboard · Rounded corners R≥5mm</text>
+  <!-- Dimension annotations -->
+  <line x1="670" y1="130" x2="670" y2="300" stroke="#c4a87a" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="680" y="220" font-family="Georgia,serif" font-size="10" fill="#c4a87a" transform="rotate(90,680,220)">140mm</text>
+  <line x1="530" y1="120" x2="670" y2="120" stroke="#c4a87a" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="600" y="115" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#c4a87a">140mm</text>
+  <!-- Footer -->
+  <text x="400" y="570" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#ccc">ĐẦU ĐỜI — Montessori High Contrast Cards · Product Specification</text>
+</svg>

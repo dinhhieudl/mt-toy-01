@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#faf6f0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0e8d8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+  <text x="400" y="45" text-anchor="middle" font-family="Georgia" font-size="26" fill="#5a4a3a" font-weight="bold">6 Sound Levels — Fill Materials</text>
+  <text x="400" y="72" text-anchor="middle" font-family="Georgia" font-size="14" fill="#8a7a6a">From softest whisper to loudest rattle</text>
+  
+  <!-- Sound wave visualization background -->
+  <rect x="60" y="90" width="680" height="440" rx="10" fill="white" stroke="#e0d8c8" stroke-width="1"/>
+  
+  <!-- Level 1: Salt (softest) -->
+  <g transform="translate(100, 130)">
+    <circle cx="30" cy="30" r="28" fill="#f5efe5" stroke="#c4a87a" stroke-width="2"/>
+    <text x="30" y="35" text-anchor="middle" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">1</text>
+    <rect x="75" y="10" width="25" height="50" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="77" y="10" width="21" height="10" rx="4" fill="#4a7ab5"/>
+    <!-- Tiny dots for salt -->
+    <circle cx="87" cy="35" r="1" fill="#e8e0d0"/>
+    <circle cx="84" cy="40" r="1" fill="#e8e0d0"/>
+    <circle cx="90" cy="42" r="1" fill="#e8e0d0"/>
+    <text x="120" y="30" font-family="Georgia" font-size="16" fill="#5a4a3a" font-weight="bold">Salt</text>
+    <text x="120" y="50" font-family="Georgia" font-size="11" fill="#8a7a6a">Very soft whisper</text>
+    <!-- Sound wave (tiny) -->
+    <path d="M220 35 Q230 25 240 35 Q250 45 260 35" stroke="#c4a87a" stroke-width="1.5" fill="none"/>
+  </g>
+  
+  <!-- Level 2: Rice -->
+  <g transform="translate(100, 200)">
+    <circle cx="30" cy="30" r="28" fill="#f5efe5" stroke="#c4a87a" stroke-width="2"/>
+    <text x="30" y="35" text-anchor="middle" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">2</text>
+    <rect x="75" y="10" width="25" height="50" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="77" y="10" width="21" height="10" rx="4" fill="#4a7ab5"/>
+    <!-- Small dots for rice -->
+    <circle cx="84" cy="30" r="2" fill="#f0e8d0"/>
+    <circle cx="90" cy="35" r="2" fill="#f0e8d0"/>
+    <circle cx="86" cy="42" r="2" fill="#f0e8d0"/>
+    <circle cx="82" cy="38" r="2" fill="#f0e8d0"/>
+    <text x="120" y="30" font-family="Georgia" font-size="16" fill="#5a4a3a" font-weight="bold">Rice</text>
+    <text x="120" y="50" font-family="Georgia" font-size="11" fill="#8a7a6a">Soft patter</text>
+    <path d="M220 35 Q230 20 240 35 Q250 50 260 35 Q270 20 280 35" stroke="#c4a87a" stroke-width="1.5" fill="none"/>
+  </g>
+  
+  <!-- Level 3: Sand -->
+  <g transform="translate(100, 270)">
+    <circle cx="30" cy="30" r="28" fill="#f5efe5" stroke="#c4a87a" stroke-width="2"/>
+    <text x="30" y="35" text-anchor="middle" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">3</text>
+    <rect x="75" y="10" width="25" height="50" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="77" y="10" width="21" height="10" rx="4" fill="#4a7ab5"/>
+    <!-- Fine dots for sand -->
+    <circle cx="83" cy="28" r="1.5" fill="#d4c4a0"/>
+    <circle cx="87" cy="32" r="1.5" fill="#d4c4a0"/>
+    <circle cx="91" cy="28" r="1.5" fill="#d4c4a0"/>
+    <circle cx="85" cy="38" r="1.5" fill="#d4c4a0"/>
+    <circle cx="89" cy="42" r="1.5" fill="#d4c4a0"/>
+    <circle cx="83" cy="44" r="1.5" fill="#d4c4a0"/>
+    <text x="120" y="30" font-family="Georgia" font-size="16" fill="#5a4a3a" font-weight="bold">Sand</text>
+    <text x="120" y="50" font-family="Georgia" font-size="11" fill="#8a7a6a">Gentle hiss</text>
+    <path d="M220 35 Q228 18 236 35 Q244 52 252 35 Q260 18 268 35 Q276 52 284 35" stroke="#c4a87a" stroke-width="1.5" fill="none"/>
+  </g>
+  
+  <!-- Level 4: Beads -->
+  <g transform="translate(100, 340)">
+    <circle cx="30" cy="30" r="28" fill="#f5efe5" stroke="#c4a87a" stroke-width="2"/>
+    <text x="30" y="35" text-anchor="middle" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">4</text>
+    <rect x="75" y="10" width="25" height="50" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="77" y="10" width="21" height="10" rx="4" fill="#4a7ab5"/>
+    <!-- Medium circles for beads -->
+    <circle cx="84" cy="30" r="3" fill="#a0c4e8"/>
+    <circle cx="90" cy="36" r="3" fill="#e8a0c4"/>
+    <circle cx="86" cy="42" r="3" fill="#a0e8c4"/>
+    <text x="120" y="30" font-family="Georgia" font-size="16" fill="#5a4a3a" font-weight="bold">Beads</text>
+    <text x="120" y="50" font-family="Georgia" font-size="11" fill="#8a7a6a">Medium click-clack</text>
+    <path d="M220 35 Q226 15 232 35 Q238 55 244 35 Q250 15 256 35 Q262 55 268 35 Q274 15 280 35" stroke="#c4a87a" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Level 5: Pebbles -->
+  <g transform="translate(440, 130)">
+    <circle cx="30" cy="30" r="28" fill="#f5efe5" stroke="#c4a87a" stroke-width="2"/>
+    <text x="30" y="35" text-anchor="middle" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">5</text>
+    <rect x="75" y="10" width="25" height="50" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="77" y="10" width="21" height="10" rx="4" fill="#4a7ab5"/>
+    <!-- Larger irregular shapes for pebbles -->
+    <ellipse cx="85" cy="30" rx="5" ry="4" fill="#a0a0a0"/>
+    <ellipse cx="91" cy="38" rx="4" ry="5" fill="#b0b0b0"/>
+    <ellipse cx="84" cy="44" rx="5" ry="3" fill="#909090"/>
+    <text x="120" y="30" font-family="Georgia" font-size="16" fill="#5a4a3a" font-weight="bold">Pebbles</text>
+    <text x="120" y="50" font-family="Georgia" font-size="11" fill="#8a7a6a">Loud rattle</text>
+    <path d="M220 35 Q224 12 228 35 Q232 58 236 35 Q240 12 244 35 Q248 58 252 35 Q256 12 260 35 Q264 58 268 35" stroke="#c4a87a" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Level 6: Beans (loudest) -->
+  <g transform="translate(440, 200)">
+    <circle cx="30" cy="30" r="28" fill="#f5efe5" stroke="#c4a87a" stroke-width="2"/>
+    <text x="30" y="35" text-anchor="middle" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">6</text>
+    <rect x="75" y="10" width="25" height="50" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="77" y="10" width="21" height="10" rx="4" fill="#4a7ab5"/>
+    <!-- Bean shapes -->
+    <ellipse cx="84" cy="28" rx="5" ry="3" fill="#8b6914" transform="rotate(-20 84 28)"/>
+    <ellipse cx="90" cy="36" rx="5" ry="3" fill="#7a5a10" transform="rotate(15 90 36)"/>
+    <ellipse cx="85" cy="44" rx="5" ry="3" fill="#9a7a20" transform="rotate(-10 85 44)"/>
+    <text x="120" y="30" font-family="Georgia" font-size="16" fill="#5a4a3a" font-weight="bold">Beans</text>
+    <text x="120" y="50" font-family="Georgia" font-size="11" fill="#8a7a6a">Loudest deep rattle</text>
+    <path d="M220 35 Q223 8 226 35 Q229 62 232 35 Q235 8 238 35 Q241 62 244 35 Q247 8 250 35 Q253 62 256 35 Q259 8 262 35" stroke="#c4a87a" stroke-width="2.5" fill="none"/>
+  </g>
+  
+  <!-- Volume meter -->
+  <g transform="translate(440, 310)">
+    <text x="0" y="0" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">Volume Spectrum</text>
+    <rect x="0" y="15" width="300" height="30" rx="4" fill="#e0d8c8"/>
+    <defs>
+      <linearGradient id="vol" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" style="stop-color:#e8d8c0;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#c4a87a;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+    <rect x="0" y="15" width="300" height="30" rx="4" fill="url(#vol)"/>
+    <text x="10" y="36" font-family="Georgia" font-size="10" fill="#5a4a3a">🤫 Soft</text>
+    <text x="240" y="36" font-family="Georgia" font-size="10" fill="#5a4a3a">🔊 Loud</text>
+    
+    <!-- Level markers -->
+    <circle x="50" cy="15" r="4" fill="#5a4a3a"/>
+    <circle x="100" cy="15" r="4" fill="#5a4a3a"/>
+    <circle x="150" cy="15" r="4" fill="#5a4a3a"/>
+    <circle x="200" cy="15" r="4" fill="#5a4a3a"/>
+    <circle x="250" cy="15" r="4" fill="#5a4a3a"/>
+    <circle x="290" cy="15" r="4" fill="#5a4a3a"/>
+    <text x="45" y="60" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">Salt</text>
+    <text x="95" y="60" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">Rice</text>
+    <text x="145" y="60" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">Sand</text>
+    <text x="195" y="60" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">Beads</text>
+    <text x="245" y="60" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">Pebbles</text>
+    <text x="290" y="60" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">Beans</text>
+  </g>
+  
+  <!-- Key insight -->
+  <rect x="440" y="420" width="300" height="80" rx="6" fill="#f5efe5" stroke="#c4a87a" stroke-width="1"/>
+  <text x="460" y="445" font-family="Georgia" font-size="12" fill="#5a4a3a" font-weight="bold">🎯 Design Principle</text>
+  <text x="460" y="465" font-family="Georgia" font-size="11" fill="#6a5a4a">Each level must sound clearly</text>
+  <text x="460" y="482" font-family="Georgia" font-size="11" fill="#6a5a4a">different from its neighbors.</text>
+  
+  <text x="400" y="575" text-anchor="middle" font-family="Georgia" font-size="11" fill="#ccc">ÂM THANH — 6 Sound Levels Detail</text>
+</svg>

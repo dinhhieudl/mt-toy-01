@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf7f2"/>
+      <stop offset="100%" stop-color="#f0ebe3"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="2" dy="3" stdDeviation="4" flood-color="#00000020"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="45" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#5a4a3a" font-weight="bold">BÍ MẬT — The Secret</text>
+  <text x="400" y="73" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8a7a6a" font-style="italic">Object Permanence Box · Product Overview</text>
+  <!-- Box - 3D isometric view -->
+  <!-- Box front -->
+  <path d="M250,280 L250,380 L450,380 L450,280 Z" fill="#d4a96a" stroke="#b8956a" stroke-width="2" filter="url(#shadow)"/>
+  <!-- Box top -->
+  <path d="M250,280 L320,230 L520,230 L450,280 Z" fill="#e0be82" stroke="#b8956a" stroke-width="2"/>
+  <!-- Box side -->
+  <path d="M450,280 L520,230 L520,330 L450,380 Z" fill="#c49a5c" stroke="#b8956a" stroke-width="2"/>
+  <!-- Hole on top -->
+  <ellipse cx="370" cy="248" rx="22" ry="10" fill="#8a6a3a" stroke="#6a4a2a" stroke-width="1.5"/>
+  <!-- Ball on top of box -->
+  <circle cx="370" cy="225" r="22" fill="#d4a96a" stroke="#b8956a" stroke-width="2"/>
+  <circle cx="362" cy="218" r="5" fill="#c49a5c" opacity="0.5"/>
+  <!-- Tray in front of box -->
+  <path d="M220,385 L220,410 L480,410 L480,385 Z" fill="#c4a27a" stroke="#b8956a" stroke-width="1.5"/>
+  <path d="M220,385 L220,395 L480,395 L480,385 Z" fill="#d4b28a" stroke="#b8956a" stroke-width="1"/>
+  <!-- Tray lip -->
+  <path d="M210,410 L210,420 L490,420 L490,410 Z" fill="#b8956a" stroke="#a08050" stroke-width="1"/>
+  <!-- Ball in tray (after drop) -->
+  <circle cx="350" cy="400" r="18" fill="#d4a96a" stroke="#b8956a" stroke-width="1.5"/>
+  <!-- Arrow showing drop path -->
+  <path d="M370,250 Q370,320 365,395" fill="none" stroke="#c4a87a" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="362,390 370,400 366,392" fill="#c4a87a"/>
+  <!-- Info panel -->
+  <rect x="510" y="120" width="260" height="380" rx="8" fill="#f5efe5" stroke="#e0d8c8" stroke-width="1"/>
+  <text x="640" y="155" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#5a4a3a" font-weight="bold">Specifications</text>
+  <line x1="525" y1="165" x2="755" y2="165" stroke="#e0d8c8" stroke-width="1"/>
+  <text x="530" y="195" font-family="Georgia,serif" font-size="12" fill="#5a4a3a" font-weight="bold">Age Range</text>
+  <text x="650" y="195" font-family="Georgia,serif" font-size="12" fill="#8a7a6a">6 – 9 months</text>
+  <text x="530" y="225" font-family="Georgia,serif" font-size="12" fill="#5a4a3a" font-weight="bold">Material</text>
+  <text x="650" y="225" font-family="Georgia,serif" font-size="12" fill="#8a7a6a">Beechwood</text>
+  <text x="530" y="255" font-family="Georgia,serif" font-size="12" fill="#5a4a3a" font-weight="bold">Box Size</text>
+  <text x="650" y="255" font-family="Georgia,serif" font-size="12" fill="#8a7a6a">150×120×80mm</text>
+  <text x="530" y="285" font-family="Georgia,serif" font-size="12" fill="#5a4a3a" font-weight="bold">Ball Diameter</text>
+  <text x="650" y="285" font-family="Georgia,serif" font-size="12" fill="#8a7a6a">⌀45mm</text>
+  <text x="530" y="315" font-family="Georgia,serif" font-size="12" fill="#5a4a3a" font-weight="bold">Hole Diameter</text>
+  <text x="650" y="315" font-family="Georgia,serif" font-size="12" fill="#8a7a6a">⌀48mm (3mm tolerance)</text>
+  <text x="530" y="345" font-family="Georgia,serif" font-size="12" fill="#5a4a3a" font-weight="bold">Core Skill</text>
+  <text x="650" y="345" font-family="Georgia,serif" font-size="12" fill="#8a7a6a">Object permanence</text>
+  <text x="530" y="375" font-family="Georgia,serif" font-size="12" fill="#5a4a3a" font-weight="bold">Sensory</text>
+  <text x="650" y="375" font-family="Georgia,serif" font-size="12" fill="#8a7a6a">Visual + Tactile</text>
+  <text x="530" y="405" font-family="Georgia,serif" font-size="12" fill="#5a4a3a" font-weight="bold">Safety</text>
+  <text x="650" y="405" font-family="Georgia,serif" font-size="12" fill="#8a7a6a">EN 71 certified</text>
+  <text x="530" y="435" font-family="Georgia,serif" font-size="12" fill="#5a4a3a" font-weight="bold">Error Control</text>
+  <text x="650" y="435" font-family="Georgia,serif" font-size="11" fill="#8a7a6a">Ball fits only correct hole</text>
+  <text x="530" y="465" font-family="Georgia,serif" font-size="12" fill="#5a4a3a" font-weight="bold">Tray</text>
+  <text x="650" y="465" font-family="Georgia,serif" font-size="12" fill="#8a7a6a">Catches ball consistently</text>
+  <!-- Dimension annotations on box -->
+  <line x1="250" y1="385" x2="250" y2="430" stroke="#c4a87a" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="450" y1="385" x2="450" y2="430" stroke="#c4a87a" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="250" y1="425" x2="450" y2="425" stroke="#c4a87a" stroke-width="1"/>
+  <text x="350" y="440" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#c4a87a">150mm</text>
+  <line x1="240" y1="280" x2="240" y2="380" stroke="#c4a87a" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="230" y="335" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#c4a87a" transform="rotate(-90,230,335)">80mm</text>
+  <text x="400" y="580" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#ccc">BÍ MẬT — Montessori Object Permanence Box · Product Specification</text>
+</svg>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>KHÔNG GIAN (Space &amp; Shape) — Final Product Specification</title>
+<style>
+  @page { size: A4; margin: 20mm 18mm; }
+  * { box-sizing: border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #3a3a3a; line-height: 1.6; max-width: 210mm; margin: 0 auto; padding: 20px; }
+  h1 { font-size: 28pt; color: #5a4a3a; border-bottom: 3px solid #c4a87a; padding-bottom: 10px; margin-top: 40px; }
+  h2 { font-size: 18pt; color: #5a4a3a; border-bottom: 1px solid #e0d8c8; padding-bottom: 6px; margin-top: 30px; }
+  h3 { font-size: 14pt; color: #8a7a6a; margin-top: 20px; }
+  .cover { text-align: center; padding: 60px 0; page-break-after: always; }
+  .cover h1 { font-size: 36pt; border: none; }
+  .cover .subtitle { font-size: 16pt; color: #8a7a6a; font-style: italic; }
+  .cover .tagline { font-size: 14pt; color: #c4a87a; margin-top: 30px; font-style: italic; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 11pt; }
+  th { background: #f5efe5; color: #5a4a3a; text-align: left; padding: 8px 10px; border: 1px solid #e0d8c8; }
+  td { padding: 7px 10px; border: 1px solid #e0d8c8; }
+  .img-container { text-align: center; margin: 20px 0; }
+  .img-container img { max-width: 100%; height: auto; border: 1px solid #e0d8c8; border-radius: 4px; }
+  .img-caption { font-size: 10pt; color: #aaa; margin-top: 5px; font-style: italic; }
+  .highlight { background: #f5efe5; padding: 12px 16px; border-left: 4px solid #c4a87a; margin: 15px 0; }
+  .phase-header { background: #5a4a3a; color: white; padding: 8px 16px; border-radius: 4px; display: inline-block; font-size: 12pt; margin-bottom: 10px; }
+  .safety-box { background: #fff5f5; border: 1px solid #e8c0c0; padding: 12px 16px; border-radius: 6px; margin: 15px 0; }
+  .safety-box h4 { color: #c0392b; margin: 0 0 8px 0; }
+  .quote { font-style: italic; color: #8a7a6a; border-left: 3px solid #c4a87a; padding-left: 15px; margin: 15px 0; }
+  .page-break { page-break-before: always; }
+  .footer { text-align: center; font-size: 9pt; color: #ccc; margin-top: 40px; padding-top: 10px; border-top: 1px solid #e0d8c8; }
+</style>
+</head>
+<body>
+
+<!-- ==================== COVER PAGE ==================== -->
+<div class="cover">
+  <h1>KHÔNG GIAN</h1>
+  <div class="subtitle">Space &amp; Shape — Geometric Solids with Silhouette Bases</div>
+  <div class="tagline">"The senses, being explorers of the world, open the way to knowledge." — Maria Montessori</div>
+  <div style="margin-top: 40px; font-size: 12pt; color: #8a7a6a;">
+    <p>Final Product Specification</p>
+    <p style="font-size: 11pt; margin-top: 20px;">Age Range: 4–6 years</p>
+    <p style="font-size: 11pt;">Category: Sensorial · Geometry · Language</p>
+    <p style="font-size: 11pt;">Version 1.0 — 2026</p>
+  </div>
+  <div class="img-container" style="margin-top: 40px;">
+    <img src="illustrations/product-overview.png" alt="KHÔNG GIAN Geometric Solids Overview">
+    <div class="img-caption">Product overview: 10 beechwood solids with silhouette-matched base plate</div>
+  </div>
+</div>
+
+<!-- ==================== PHASE 1: EDUCATIONAL GOAL PROFILE ==================== -->
+<h1>Phase 1: Educational Goal Profile</h1>
+
+<div class="phase-header">🎯 Core Learning Objectives</div>
+
+<table>
+  <tr><th style="width: 30%;">Parameter</th><th>Specification</th></tr>
+  <tr><td><strong>Product Name</strong></td><td>KHÔNG GIAN (Space &amp; Shape)</td></tr>
+  <tr><td><strong>Age Range</strong></td><td>4–6 years (Upper Primary / Extended Casa)</td></tr>
+  <tr><td><strong>Core Skill</strong></td><td>3D geometric recognition, spatial reasoning, mathematical vocabulary building</td></tr>
+  <tr><td><strong>Sensory Domain</strong></td><td>Visual + Tactile — stereognostic sense (3D shape recognition by touch alone)</td></tr>
+  <tr><td><strong>Montessori Principle</strong></td><td>Sensorial — Visual &amp; Stereognostic exploration; Preparation for geometry</td></tr>
+  <tr><td><strong>Long-Term Goal</strong></td><td>Build a mental library of 3D geometric forms; prepare for formal geometry study; develop spatial visualization and mathematical language</td></tr>
+</table>
+
+<div class="highlight">
+  <strong>Why Geometric Solids?</strong> Montessori believed that children learn geometry through their hands before their eyes. The Geometric Solids material isolates the concept of 3D form — no numbers, no measurements, just pure shape. By handling these solids, children internalize spatial relationships that form the foundation for later mathematics, engineering, architecture, and art.
+</div>
+
+<div class="quote">
+  "Geometry is inherent in nature. The crystals of snow, the honeycomb, the spider's web, the shells of mollusks — everywhere we find geometric forms." — Maria Montessori
+</div>
+
+<h3>Developmental Milestones Addressed</h3>
+<table>
+  <tr><th>Domain</th><th>Milestone</th><th>How This Toy Addresses It</th></tr>
+  <tr><td>Cognitive</td><td>Classification &amp; categorization</td><td>Sorting solids by properties: rolls/doesn't roll, has flat faces/curved surfaces</td></tr>
+  <tr><td>Sensory</td><td>Stereognostic perception</td><td>Blindfolded matching — recognizing shape by touch alone</td></tr>
+  <tr><td>Language</td><td>Precise vocabulary</td><td>Sphere, cube, cylinder, cone, ellipsoid, prism, pyramid, ovoid</td></tr>
+  <tr><td>Spatial</td><td>3D visualization</td><td>Understanding 2D silhouettes as projections of 3D objects</td></tr>
+  <tr><td>Math</td><td>Geometric foundations</td><td>Counting faces, edges, vertices; understanding symmetry</td></tr>
+  <tr><td>Concentration</td><td>Sustained attention</td><td>Matching 10 solids requires focus and systematic approach</td></tr>
+</table>
+
+<!-- ==================== PHASE 2: MATERIAL & ERGONOMIC SPECS ==================== -->
+<div class="page-break"></div>
+<h1>Phase 2: Material &amp; Ergonomic Specifications</h1>
+
+<div class="phase-header">📐 Dimensions &amp; Materials</div>
+
+<h3>Component Inventory</h3>
+<table>
+  <tr><th>#</th><th>Solid Name</th><th>Vietnamese</th><th>Dimensions</th><th>Key Properties</th></tr>
+  <tr><td>1</td><td>Sphere</td><td>Cầu</td><td>Ø50mm</td><td>Curved surface only; rolls in all directions</td></tr>
+  <tr><td>2</td><td>Cube</td><td>Lập phương</td><td>50 × 50 × 50mm</td><td>6 square faces; 12 edges; 8 vertices; doesn't roll</td></tr>
+  <tr><td>3</td><td>Cylinder</td><td>Trụ tròn</td><td>Ø45 × 60mm</td><td>2 circular faces + 1 curved; rolls one direction</td></tr>
+  <tr><td>4</td><td>Cone</td><td>Nón</td><td>Ø50 base × 60mm tall</td><td>1 vertex + 1 circular base; spins on point</td></tr>
+  <tr><td>5</td><td>Ellipsoid</td><td>Elipxoit</td><td>50 × 38mm</td><td>Elongated sphere; rolls but wobbles</td></tr>
+  <tr><td>6</td><td>Triangular Prism</td><td>Lăng trụ tam giác</td><td>60 × 52 × 40mm</td><td>2 triangular + 3 rectangular faces</td></tr>
+  <tr><td>7</td><td>Rectangular Prism</td><td>Lăng trụ chữ nhật</td><td>60 × 45 × 35mm</td><td>6 rectangular faces; like an elongated cube</td></tr>
+  <tr><td>8</td><td>Triangular Pyramid</td><td>Tứ diện</td><td>60mm base edge × 55mm tall</td><td>4 triangular faces; 4 vertices; 6 edges</td></tr>
+  <tr><td>9</td><td>Square Pyramid</td><td>Tứ giác đáy vuông</td><td>55mm base × 60mm tall</td><td>1 square + 4 triangular faces; 5 vertices</td></tr>
+  <tr><td>10</td><td>Ovoid</td><td>Hình trứng</td><td>40 × 50mm</td><td>Egg-shaped; asymmetrical; stands on wide end</td></tr>
+  <tr><td>—</td><td>Base Plate</td><td>Đế</td><td>500 × 250 × 15mm</td><td>10 recessed silhouettes (2mm depth)</td></tr>
+</table>
+
+<div class="highlight">
+  <strong>Size Range:</strong> All solids are 40–60mm, designed for comfortable grip by 4–6 year old hands. The base plate is 500 × 250mm — wide enough for all 10 silhouettes, narrow enough for a child to reach across.
+</div>
+
+<h3>Material Details</h3>
+<table>
+  <tr><th>Component</th><th>Material</th><th>Finish</th><th>Safety Notes</th></tr>
+  <tr><td>10 solids</td><td>Beechwood (FSC certified)</td><td>Smooth sanded (220 grit); natural linseed oil finish; visible wood grain</td><td>Non-toxic finish; no splinters; rounded edges R1mm minimum</td></tr>
+  <tr><td>Base plate</td><td>Beechwood (FSC certified)</td><td>Smooth sanded; natural oil finish; silhouettes CNC-routed 2mm deep</td><td>Same finish as solids; rounded corners; felt pads on bottom to protect surfaces</td></tr>
+</table>
+
+<div class="safety-box">
+  <h4>⚠ Safety Compliance</h4>
+  <ul>
+    <li>EN 71 (European Toy Safety Standard)</li>
+    <li>ASTM F963 (US Toy Safety Standard)</li>
+    <li>CPSIA compliant — no phthalates, no lead, no BPA</li>
+    <li>GB 6675 (Chinese National Toy Safety Standard)</li>
+    <li>Minimum size 40mm — exceeds small parts regulation (31.7mm)</li>
+    <li>All edges rounded; no sharp corners</li>
+    <li>Splinter-tested; grain direction checked during production</li>
+  </ul>
+</div>
+
+<h3>Ergonomic Design</h3>
+<table>
+  <tr><th>Feature</th><th>Design Decision</th><th>Rationale</th></tr>
+  <tr><td>Solid size (40-60mm)</td><td>Fits comfortably in one hand</td><td>4-6 year old hand span: 100-120mm; each solid is graspable</td></tr>
+  <tr><td>Wood grain visible</td><td>Not painted over</td><td>Provides additional tactile information; natural aesthetic</td></tr>
+  <tr><td>Silhouette depth (2mm)</td><td>Shallow recess</td><td>Tactile confirmation of correct placement without visual reliance</td></tr>
+  <tr><td>Base plate weight</td><td>~600g</td><td>Heavy enough to stay in place during use; light enough for child to carry</td></tr>
+  <tr><td>Felt pads</td><td>4 adhesive felt pads on plate bottom</td><td>Protects table surfaces; prevents sliding</td></tr>
+</table>
+
+<!-- ==================== PHASE 3: STRUCTURAL CONCEPT ==================== -->
+<div class="page-break"></div>
+<h1>Phase 3: Structural Concept</h1>
+
+<div class="phase-header">🏗️ Error Control &amp; Physical Design</div>
+
+<h3>Error Control Mechanism</h3>
+<p>The error control in KHÔNG GIAN is <strong>physical and tactile</strong> — each solid fits only its designated silhouette on the base plate:</p>
+
+<div class="img-container">
+  <img src="illustrations/base-plate-silhouettes.png" alt="Base Plate Silhouettes">
+  <div class="img-caption">Base plate with 10 recessed silhouettes — each solid has a unique home</div>
+</div>
+
+<table>
+  <tr><th>Error Type</th><th>What Happens</th><th>How Child Self-Corrects</th></tr>
+  <tr><td><strong>Wrong silhouette</strong></td><td>Solid doesn't sit flat; wobbles or overhangs the recess</td><td>Visually and tactilely obvious — move to correct spot</td></tr>
+  <tr><td><strong>Wrong orientation</strong></td><td>Some solids (prisms, pyramids) need correct face down</td><td>Child experiments until solid sits flush in recess</td></tr>
+  <tr><td><strong>Similar shapes confused</strong></td><td>Sphere vs. cylinder (both have circular silhouette)</td><td>Cylinder has different recess shape (slightly taller); rolling test distinguishes them</td></tr>
+  <tr><td><strong>Blindfolded matching error</strong></td><td>Wrong solid placed on wrong silhouette</td><td>When blindfold is removed, visual mismatch is immediately apparent</td></tr>
+</table>
+
+<div class="highlight">
+  <strong>The 2D-3D Bridge:</strong> The key insight of this material is connecting 3D objects to their 2D projections. A sphere's silhouette is a circle. A cube's silhouette is a square. A cone's silhouette is a triangle. This fundamental concept — that 3D objects cast 2D shadows — is the foundation of technical drawing, engineering, and computer graphics.
+</div>
+
+<h3>All 10 Geometric Solids</h3>
+<div class="img-container">
+  <img src="illustrations/all-10-solids.png" alt="The 10 Geometric Solids">
+  <div class="img-caption">All 10 beechwood solids — from simple (sphere, cube) to complex (pyramids, ovoid)</div>
+</div>
+
+<h4>Physical Design Principles</h4>
+<ul>
+  <li><strong>Natural material:</strong> Beechwood with visible grain — no paint, no lacquer, no synthetic coatings</li>
+  <li><strong>Consistent proportions:</strong> All solids sized 40-60mm for visual harmony and ergonomic consistency</li>
+  <li><strong>Precise geometry:</strong> CNC-machined for mathematical accuracy; faces are true planes, curves are true arcs</li>
+  <li><strong>Tactile differentiation:</strong> The wood grain direction varies by solid, providing subtle tactile cues for blindfolded work</li>
+</ul>
+
+<h4>Silhouette Differentiation Strategy</h4>
+<table>
+  <tr><th>Silhouette Shape</th><th>Solid(s)</th><th>How to Distinguish</th></tr>
+  <tr><td>Circle</td><td>Sphere, Cylinder</td><td>Cylinder silhouette is slightly larger; recess depth differs; rolling test</td></tr>
+  <tr><td>Circle with center dot</td><td>Cone</td><td>Center dot = apex shadow; unique to cone</td></tr>
+  <tr><td>Ellipse</td><td>Ellipsoid</td><td>Distinct oval shape; no other solid has this silhouette</td></tr>
+  <tr><td>Triangle</td><td>Triangular Prism, Triangular Pyramid</td><td>Prism triangle is wider/shorter; pyramid triangle is taller/narrower</td></tr>
+  <tr><td>Square/Rectangle</td><td>Cube, Rectangular Prism, Square Pyramid</td><td>Cube = square; Rect. Prism = rectangle; Sq. Pyramid = square with apex</td></tr>
+  <tr><td>Egg shape</td><td>Ovoid</td><td>Asymmetrical; wider at one end; unique silhouette</td></tr>
+</table>
+
+<!-- ==================== PHASE 4: USAGE GUIDE ==================== -->
+<div class="page-break"></div>
+<h1>Phase 4: Parent Usage Guide &amp; Developmental Observation</h1>
+
+<div class="phase-header">👨‍👩‍👧 How to Present This Activity</div>
+
+<h3>Setting Up</h3>
+<ol>
+  <li>Place the base plate on a table or work mat</li>
+  <li>Remove all 10 solids from their silhouettes; place them in a basket or to the left of the plate</li>
+  <li>Sit beside the child (not across from them)</li>
+  <li>Begin with 3-5 solids (sphere, cube, cylinder, cone, ovoid) — not all 10 at first</li>
+</ol>
+
+<h3>Demonstration Script (for parent)</h3>
+<div class="highlight">
+  <em>"I'm going to show you something special. These are called geometric solids. Each one has a home on this board."</em><br><br>
+  1. Pick up the sphere — "This is a sphere. Feel it. It's round all over."<br>
+  2. Run your fingers around it — "No edges. No corners. Just curves."<br>
+  3. Place it on its silhouette — "It fits here, in this circle."<br>
+  4. Roll it gently — "A sphere rolls in every direction."<br>
+  5. <em>"Now you try. Find where this one belongs."</em>
+</div>
+
+<h3>Progression Stages</h3>
+<table>
+  <tr><th>Stage</th><th>Solids Used</th><th>Activity</th><th>Goal</th></tr>
+  <tr><td>1 — Introduction</td><td>5 basic: Sphere, Cube, Cylinder, Cone, Ovoid</td><td>Match solid to silhouette with visual help</td><td>Learn names and basic properties</td></tr>
+  <tr><td>2 — Expansion</td><td>All 10 solids</td><td>Match all solids to silhouettes</td><td>Complete set recognition</td></tr>
+  <tr><td>3 — Sorting</td><td>All 10</td><td>Sort by property: rolls/doesn't roll, curved/flat</td><td>Classification skills</td></tr>
+  <tr><td>4 — Blindfolded</td><td>Start with 3, expand to 10</td><td>Feel solid, find its silhouette by touch</td><td>Stereognostic sense development</td></tr>
+  <tr><td>5 — Language</td><td>All 10</td><td>Three-period lesson: "Show me the cone" → "What is this?"</td><td>Vocabulary mastery</td></tr>
+  <tr><td>6 — Extension</td><td>All 10 + environment</td><td>Find matching shapes in the real world</td><td>Transfer to environment</td></tr>
+</table>
+
+<h3>Developmental Observation Table</h3>
+<table>
+  <tr><th>Observation</th><th>What It Indicates</th><th>Next Step</th></tr>
+  <tr><td>Matches 5 basic solids visually</td><td>Visual discrimination developing</td><td>Add remaining 5 solids</td></tr>
+  <tr><td>Matches all 10 without errors</td><td>Strong visual-spatial recognition</td><td>Introduce blindfolded matching</td></tr>
+  <tr><td>Sorts by "rolls vs. doesn't roll"</td><td>Property-based classification emerging</td><td>Introduce more sorting categories</td></tr>
+  <tr><td>Names 5+ solids correctly</td><td>Geometric vocabulary developing</td><td>Three-period lesson for remaining solids</td></tr>
+  <tr><td>Matches blindfolded (3 solids)</td><td>Stereognostic sense developing</td><td>Expand to 5, then 10 solids blindfolded</td></tr>
+  <tr><td>Identifies shapes in environment</td><td>Knowledge transferred to real world</td><td>Activity complete — concepts internalized</td></tr>
+  <tr><td>Counts faces, edges, vertices</td><td>Ready for formal geometry</td><td>Introduce geometric nomenclature cards</td></tr>
+</table>
+
+<h3>Expansion Activities</h3>
+<table>
+  <tr><th>Activity</th><th>Description</th><th>Skill Extended</th></tr>
+  <tr><td>Shape Walk</td><td>Walk around the house/neighborhood; find real-world examples of each solid</td><td>Environmental awareness, transfer learning</td></tr>
+  <tr><td>Shadow Play</td><td>Use a flashlight to cast actual shadows of solids; compare to silhouettes on plate</td><td>Light/shadow science, projection concepts</td></tr>
+  <tr><td>Building Challenges</td><td>Stack solids to build structures; which combinations are stable?</td><td>Engineering thinking, balance, gravity</td></tr>
+  <tr><td>Drawing Templates</td><td>Trace the silhouettes; draw what the 3D solid looks like from different angles</td><td>Art, spatial visualization, technical drawing prep</td></tr>
+  <tr><td>Clay Sculpting</td><td>Use clay to create the solids from scratch; compare to wood originals</td><td>3D construction, proportional reasoning</td></tr>
+  <tr><td>Volume Comparison</td><td>Fill solids with rice/sand; which holds more? Order by volume</td><td>Measurement, volume concepts, comparison</td></tr>
+  <tr><td>Geometric Story</td><td>Create a story where each solid is a character with personality based on its properties</td><td>Creative writing, language, personification</td></tr>
+</table>
+
+<!-- ==================== PHASE 5: PACKAGING & UNBOXING ==================== -->
+<div class="page-break"></div>
+<h1>Phase 5: Packaging &amp; Unboxing Experience</h1>
+
+<div class="phase-header">📦 Sustainable Packaging Design</div>
+
+<h3>Box Specifications</h3>
+<table>
+  <tr><th>Component</th><th>Material</th><th>Dimensions</th><th>Details</th></tr>
+  <tr><td>Outer box</td><td>350gsm kraft cardboard (unbleached)</td><td>550 × 300 × 60mm</td><td>Matte finish, soy-based ink printing; geometric pattern emboss on lid</td></tr>
+  <tr><td>Inner tray</td><td>Molded pulp (recycled paper fiber)</td><td>Custom molded with 10 circular cavities + base plate slot</td><td>Each solid rests in its own cavity; base plate slides into side slot</td></tr>
+  <tr><td>Protection wrap</td><td>Recycled tissue paper</td><td>—</td><td>Wraps base plate to prevent scratches</td></tr>
+  <tr><td>Information card</td><td>Recycled kraft paper</td><td>A5 folded</td><td>Usage guide + shape identification chart + care instructions</td></tr>
+  <tr><td>Shape card set</td><td>Recycled cardstock</td><td>10 cards, 80 × 80mm each</td><td>3D illustration on front, properties on back</td></tr>
+</table>
+
+<h3>4-Step Unboxing Experience</h3>
+
+<div class="highlight">
+  <strong>Design Philosophy:</strong> The unboxing should feel like opening a treasure chest of geometric discoveries. Each layer reveals something new, building anticipation and respect for the material.
+</div>
+
+<table>
+  <tr><th>Step</th><th>Action</th><th>Sensory Experience</th></tr>
+  <tr><td><strong>1. Discover</strong></td><td>See the kraft box with embossed geometric pattern on lid</td><td>Visual — run fingers over raised geometric shapes on box surface</td></tr>
+  <tr><td><strong>2. Open</strong></td><td>Lift lid; see 10 solids nestled in individual pulp cavities</td><td>Visual — warm wood tones; organized, satisfying arrangement</td></tr>
+  <tr><td><strong>3. Touch</strong></td><td>Pick up each solid; feel the weight and texture of beechwood</td><td>Tactile — smooth wood grain; satisfying heft; cool surface warming in hand</td></tr>
+  <tr><td><strong>4. Arrange</strong></td><td>Place base plate on table; match each solid to its silhouette</td><td>Visual + tactile — the "aha" moment of 2D-3D connection</td></tr>
+</table>
+
+<h3>Sustainable Materials Commitment</h3>
+<table>
+  <tr><th>Material</th><th>Sustainability Feature</th></tr>
+  <tr><td>Kraft cardboard</td><td>FSC certified, 100% recyclable, biodegradable</td></tr>
+  <tr><td>Molded pulp tray</td><td>Made from 100% recycled paper; fully compostable</td></tr>
+  <tr><td>Soy-based inks</td><td>Non-toxic, lower VOC emissions than petroleum-based inks</td></tr>
+  <tr><td>Beechwood</td><td>FSC certified sustainable forestry; biodegradable; durable for generations</td></tr>
+  <tr><td>No plastic</td><td>Zero plastic in entire packaging — no shrink wrap, no foam, no blister packs</td></tr>
+  <tr><td>Shape cards</td><td>Printed on 100% post-consumer recycled cardstock</td></tr>
+</table>
+
+<div class="quote">
+  "The environment must be a living one, directed by a purposeful intelligence." — Maria Montessori<br>
+  We package that intelligence sustainably.
+</div>
+
+<h3>Care Instructions (included in box)</h3>
+<ul>
+  <li><strong>Beechwood solids:</strong> Wipe with dry or slightly damp cloth. Do not soak or submerge in water.</li>
+  <li><strong>Base plate:</strong> Wipe with damp cloth. Re-oil with food-safe linseed oil annually.</li>
+  <li><strong>Storage:</strong> Store solids on the base plate when not in use. This keeps the set complete and teaches organization.</li>
+  <li><strong>Avoid:</strong> Direct sunlight for extended periods (may cause wood to crack or fade). Keep away from heat sources.</li>
+</ul>
+
+<h3>Shape Reference Card (included)</h3>
+<table>
+  <tr><th>Solid</th><th>Key Property</th><th>Real-World Example</th></tr>
+  <tr><td>Sphere</td><td>Curved surface; rolls in all directions</td><td>Basketball, globe, marble</td></tr>
+  <tr><td>Cube</td><td>6 equal square faces; doesn't roll</td><td>Dice, sugar cube, box</td></tr>
+  <tr><td>Cylinder</td><td>Rolls one direction; stacks well</td><td>Can, pipe, candle</td></tr>
+  <tr><td>Cone</td><td>1 point (vertex); spins on tip</td><td>Ice cream cone, party hat, funnel</td></tr>
+  <tr><td>Ellipsoid</td><td>Elongated sphere; wobbles when rolled</td><td>Rugby ball, egg (approximate)</td></tr>
+  <tr><td>Triangular Prism</td><td>2 triangular + 3 rectangular faces</td><td>Wedge, Toblerone box, ramp</td></tr>
+  <tr><td>Rectangular Prism</td><td>6 rectangular faces; elongated cube</td><td>Brick, book, cereal box</td></tr>
+  <tr><td>Triangular Pyramid</td><td>4 triangular faces; sharp point</td><td>Pyramid model, tetrahedron</td></tr>
+  <tr><td>Square Pyramid</td><td>1 square base + 4 triangular faces</td><td>Egyptian pyramid, roof shape</td></tr>
+  <tr><td>Ovoid</td><td>Egg-shaped; asymmetrical; stands on wide end</td><td>Egg, avocado pit</td></tr>
+</table>
+
+<div class="footer">
+  KHÔNG GIAN (Space &amp; Shape) — Final Product Specification v1.0<br>
+  © 2026 Montessori Toy Collection · All rights reserved
+</div>
+
+</body>
+</html>

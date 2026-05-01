@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf6ef"/>
+      <stop offset="100%" stop-color="#f0e8d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+  <text x="400" y="40" text-anchor="middle" font-family="Georgia" font-size="26" fill="#5a4a3a" font-weight="bold">Sorting Mechanism</text>
+  <text x="400" y="65" text-anchor="middle" font-family="Georgia" font-size="13" fill="#8a7a6a" font-style="italic">How the wooden frame constrains placement for error control</text>
+  
+  <!-- Frame with correct order -->
+  <rect x="60" y="90" width="680" height="180" rx="10" fill="#fff" stroke="#e0d8c8" stroke-width="1.5"/>
+  <text x="400" y="120" text-anchor="middle" font-family="Georgia" font-size="16" fill="#5a4a3a" font-weight="bold">Correct Arrangement — Red Shades</text>
+  
+  <!-- Wooden frame with slots -->
+  <rect x="100" y="140" width="600" height="60" rx="6" fill="#c4a060" stroke="#a08040" stroke-width="2"/>
+  <!-- Slots carved into frame -->
+  <rect x="115" y="145" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="185" y="145" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="255" y="145" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="345" y="145" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="415" y="145" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="485" y="145" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="575" y="145" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="645" y="145" width="0" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  
+  <!-- Tablets in correct order (dark to light) -->
+  <rect x="120" y="150" width="45" height="40" rx="3" fill="#cc3333"/>
+  <rect x="190" y="150" width="45" height="40" rx="3" fill="#dd4444"/>
+  <rect x="260" y="150" width="45" height="40" rx="3" fill="#e85555"/>
+  <rect x="350" y="150" width="45" height="40" rx="3" fill="#ee7777"/>
+  <rect x="420" y="150" width="45" height="40" rx="3" fill="#f08888"/>
+  <rect x="490" y="150" width="45" height="40" rx="3" fill="#f5aaaa"/>
+  <rect x="580" y="150" width="45" height="40" rx="3" fill="#f8cccc"/>
+  
+  <!-- Gradient arrow under -->
+  <text x="400" y="215" text-anchor="middle" font-family="Georgia" font-size="11" fill="#8a7a6a">Dark → → → → → → Light (smooth gradation)</text>
+  <text x="400" y="235" text-anchor="middle" font-family="Georgia" font-size="10" fill="#27ae60">✓ Tablets sit flat — frame accepts correct order</text>
+  
+  <!-- Incorrect arrangement -->
+  <rect x="60" y="300" width="680" height="180" rx="10" fill="#fff" stroke="#e8c0c0" stroke-width="1.5"/>
+  <text x="400" y="330" text-anchor="middle" font-family="Georgia" font-size="16" fill="#c0392b" font-weight="bold">Incorrect Arrangement — Visual Error</text>
+  
+  <!-- Frame with wrong order -->
+  <rect x="100" y="350" width="600" height="60" rx="6" fill="#c4a060" stroke="#a08040" stroke-width="2"/>
+  <rect x="115" y="355" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="185" y="355" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="255" y="355" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="345" y="355" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="415" y="355" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="485" y="355" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  <rect x="575" y="355" width="55" height="50" rx="3" fill="#b08030" opacity="0.5"/>
+  
+  <!-- Tablets in WRONG order (jumbled) -->
+  <rect x="120" y="360" width="45" height="40" rx="3" fill="#f08888"/>  <!-- light in dark slot -->
+  <rect x="190" y="360" width="45" height="40" rx="3" fill="#cc3333"/>  <!-- dark in medium slot -->
+  <rect x="260" y="360" width="45" height="40" rx="3" fill="#f5aaaa"/>  <!-- lightest in medium-dark -->
+  <rect x="350" y="360" width="45" height="40" rx="3" fill="#dd4444"/>  <!-- dark-medium in medium -->
+  <rect x="420" y="360" width="45" height="40" rx="3" fill="#f8cccc"/>  <!-- lightest in medium-light -->
+  <rect x="490" y="360" width="45" height="40" rx="3" fill="#e85555"/>  <!-- medium in light -->
+  <rect x="580" y="360" width="45" height="40" rx="3" fill="#ee7777"/>  <!-- medium-light in lightest -->
+  
+  <!-- Error indicators -->
+  <text x="143" y="420" text-anchor="middle" font-family="Georgia" font-size="14" fill="#c0392b">✗</text>
+  <text x="208" y="420" text-anchor="middle" font-family="Georgia" font-size="14" fill="#c0392b">✗</text>
+  <text x="278" y="420" text-anchor="middle" font-family="Georgia" font-size="14" fill="#c0392b">✗</text>
+  <text x="373" y="420" text-anchor="middle" font-family="Georgia" font-size="14" fill="#c0392b">✗</text>
+  <text x="443" y="420" text-anchor="middle" font-family="Georgia" font-size="14" fill="#c0392b">✗</text>
+  <text x="508" y="420" text-anchor="middle" font-family="Georgia" font-size="14" fill="#c0392b">✗</text>
+  <text x="603" y="420" text-anchor="middle" font-family="Georgia" font-size="14" fill="#c0392b">✗</text>
+  
+  <text x="400" y="445" text-anchor="middle" font-family="Georgia" font-size="11" fill="#c0392b">✗ Gradation is broken — child sees the visual disorder</text>
+  <text x="400" y="465" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">No physical block, but the eye catches the error immediately</text>
+  
+  <!-- How error control works -->
+  <rect x="60" y="500" width="680" height="70" rx="8" fill="#f5efe5" stroke="#c4a87a" stroke-width="1.5"/>
+  <text x="400" y="525" text-anchor="middle" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">Error Control: Visual Gradation</text>
+  <text x="400" y="548" text-anchor="middle" font-family="Georgia" font-size="11" fill="#8a7a6a">Frame constrains position · Wrong order creates visible color jumps · Child self-corrects by comparing adjacent tablets</text>
+  <text x="400" y="563" text-anchor="middle" font-family="Georgia" font-size="10" fill="#c4a87a">Montessori principle: The material itself teaches — no adult correction needed</text>
+</svg>

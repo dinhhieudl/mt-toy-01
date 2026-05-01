@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf6ef"/>
+      <stop offset="100%" stop-color="#f0e8d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+  <text x="400" y="40" text-anchor="middle" font-family="Georgia" font-size="26" fill="#5a4a3a" font-weight="bold">Usage Activities</text>
+  <text x="400" y="65" text-anchor="middle" font-family="Georgia" font-size="13" fill="#8a7a6a" font-style="italic">Parent Guide — Progressive Play Stages</text>
+  
+  <!-- Activity 1 -->
+  <rect x="40" y="90" width="230" height="200" rx="8" fill="#fff" stroke="#e0d8c8" stroke-width="1.5"/>
+  <circle cx="75" cy="118" r="16" fill="#5a4a3a"/>
+  <text x="75" y="123" text-anchor="middle" font-family="Georgia" font-size="14" fill="#fff" font-weight="bold">1</text>
+  <text x="155" y="123" text-anchor="middle" font-family="Georgia" font-size="15" fill="#5a4a3a" font-weight="bold">Peekaboo Face</text>
+  <!-- Illustration: face behind silk -->
+  <circle cx="155" cy="195" r="35" fill="#e8dcc4" opacity="0.5"/>
+  <circle cx="143" cy="185" r="4" fill="#5a4a3a"/>
+  <circle cx="167" cy="185" r="4" fill="#5a4a3a"/>
+  <path d="M148 200 Q155 210 162 200" fill="none" stroke="#5a4a3a" stroke-width="1.5"/>
+  <text x="155" y="250" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Parent hides face with silk</text>
+  <text x="155" y="265" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Child sees through → laughs</text>
+  <text x="155" y="280" text-anchor="middle" font-family="Georgia" font-size="10" fill="#c4a87a">Skill: Anticipation &amp; joy</text>
+  
+  <!-- Activity 2 -->
+  <rect x="285" y="90" width="230" height="200" rx="8" fill="#fff" stroke="#e0d8c8" stroke-width="1.5"/>
+  <circle cx="320" cy="118" r="16" fill="#5a4a3a"/>
+  <text x="320" y="123" text-anchor="middle" font-family="Georgia" font-size="14" fill="#fff" font-weight="bold">2</text>
+  <text x="400" y="123" text-anchor="middle" font-family="Georgia" font-size="15" fill="#5a4a3a" font-weight="bold">Hide Toy</text>
+  <!-- Illustration: toy under cotton -->
+  <rect x="365" y="170" width="70" height="50" rx="6" fill="#d8d0c0"/>
+  <rect x="375" y="160" width="20" height="20" rx="3" fill="#c4a87a" opacity="0.6"/>
+  <rect x="405" y="165" width="15" height="15" rx="2" fill="#a8b8a0" opacity="0.6"/>
+  <text x="400" y="245" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Hide toy under cotton</text>
+  <text x="400" y="260" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Child lifts scarf → finds toy</text>
+  <text x="400" y="280" text-anchor="middle" font-family="Georgia" font-size="10" fill="#c4a87a">Skill: Object permanence</text>
+  
+  <!-- Activity 3 -->
+  <rect x="530" y="90" width="230" height="200" rx="8" fill="#fff" stroke="#e0d8c8" stroke-width="1.5"/>
+  <circle cx="565" cy="118" r="16" fill="#5a4a3a"/>
+  <text x="565" y="123" text-anchor="middle" font-family="Georgia" font-size="14" fill="#fff" font-weight="bold">3</text>
+  <text x="665" y="123" text-anchor="middle" font-family="Georgia" font-size="15" fill="#5a4a3a" font-weight="bold">Texture Sort</text>
+  <!-- Illustration: sorting silk vs cotton -->
+  <rect x="590" y="165" width="50" height="50" rx="4" fill="#e8dcc4" opacity="0.5" stroke="#c4b898"/>
+  <text x="615" y="195" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">silk</text>
+  <rect x="655" y="165" width="50" height="50" rx="4" fill="#d8d0c0" stroke="#b8b0a0"/>
+  <text x="680" y="195" text-anchor="middle" font-family="Georgia" font-size="9" fill="#6a5a4a">cotton</text>
+  <text x="665" y="245" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Child sorts scarves by feel</text>
+  <text x="665" y="260" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Silk pile vs cotton pile</text>
+  <text x="665" y="280" text-anchor="middle" font-family="Georgia" font-size="10" fill="#c4a87a">Skill: Classification</text>
+  
+  <!-- Activity 4 (bottom center) -->
+  <rect x="285" y="310" width="230" height="200" rx="8" fill="#fff" stroke="#e0d8c8" stroke-width="1.5"/>
+  <circle cx="320" cy="338" r="16" fill="#5a4a3a"/>
+  <text x="320" y="343" text-anchor="middle" font-family="Georgia" font-size="14" fill="#fff" font-weight="bold">4</text>
+  <text x="400" y="343" text-anchor="middle" font-family="Georgia" font-size="15" fill="#5a4a3a" font-weight="bold">Mystery Box</text>
+  <!-- Illustration: box with scarf -->
+  <rect x="370" y="370" width="60" height="45" rx="3" fill="#c4a87a" opacity="0.4" stroke="#a08060"/>
+  <path d="M375 370 Q400 355 425 370" fill="none" stroke="#a08060" stroke-width="1.5"/>
+  <circle cx="400" cy="395" r="8" fill="#d4a855" opacity="0.5"/>
+  <text x="400" y="440" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Place toy in box, cover with scarf</text>
+  <text x="400" y="455" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Child removes scarf → opens box</text>
+  <text x="400" y="480" text-anchor="middle" font-family="Georgia" font-size="10" fill="#c4a87a">Skill: Sequential problem solving</text>
+  
+  <!-- Developmental timeline -->
+  <rect x="40" y="530" width="720" height="50" rx="6" fill="#5a4a3a"/>
+  <text x="400" y="552" text-anchor="middle" font-family="Georgia" font-size="12" fill="#f5efe5">Progression: Face peekaboo → Toy hide/reveal → Texture sorting → Multi-step mystery</text>
+  <text x="400" y="570" text-anchor="middle" font-family="Georgia" font-size="10" fill="#c4a87a">Each stage builds on the previous — follow the child's interest</text>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#faf6f0"/>
+  
+  <text x="400" y="45" text-anchor="middle" font-family="Georgia" font-size="26" fill="#5a4a3a" font-weight="bold">5 Geometric Shapes — Detail Diagram</text>
+  <text x="400" y="72" text-anchor="middle" font-family="Georgia" font-size="14" fill="#8a7a6a">Each shape: unique wood type, texture, and weight</text>
+  
+  <!-- Shape 1: Circle (Beech) -->
+  <g transform="translate(80, 110)">
+    <rect x="0" y="0" width="150" height="180" rx="8" fill="white" stroke="#e0d8c8" stroke-width="1"/>
+    <circle cx="75" cy="70" r="45" fill="#d4a574" stroke="#8a6a3a" stroke-width="2.5"/>
+    <circle cx="75" cy="70" r="35" fill="none" stroke="#c49a6c" stroke-width="1" stroke-dasharray="4,3"/>
+    <circle cx="75" cy="70" r="5" fill="#b8864e"/>
+    <text x="75" y="140" text-anchor="middle" font-family="Georgia" font-size="16" fill="#5a4a3a" font-weight="bold">Circle</text>
+    <text x="75" y="158" text-anchor="middle" font-family="Georgia" font-size="11" fill="#8a7a6a">⌀50mm</text>
+    <text x="75" y="173" text-anchor="middle" font-family="Georgia" font-size="10" fill="#c4a87a">Beechwood</text>
+  </g>
+  
+  <!-- Shape 2: Square (Oak) -->
+  <g transform="translate(250, 110)">
+    <rect x="0" y="0" width="150" height="180" rx="8" fill="white" stroke="#e0d8c8" stroke-width="1"/>
+    <rect x="30" y="25" width="90" height="90" rx="2" fill="#c49a6c" stroke="#8a6a3a" stroke-width="2.5"/>
+    <rect x="40" y="35" width="70" height="70" rx="1" fill="none" stroke="#b88a5c" stroke-width="1" stroke-dasharray="4,3"/>
+    <line x1="30" y1="25" x2="120" y2="115" stroke="#a07840" stroke-width="0.5" opacity="0.3"/>
+    <line x1="120" y1="25" x2="30" y2="115" stroke="#a07840" stroke-width="0.5" opacity="0.3"/>
+    <text x="75" y="140" text-anchor="middle" font-family="Georgia" font-size="16" fill="#5a4a3a" font-weight="bold">Square</text>
+    <text x="75" y="158" text-anchor="middle" font-family="Georgia" font-size="11" fill="#8a7a6a">45 × 45mm</text>
+    <text x="75" y="173" text-anchor="middle" font-family="Georgia" font-size="10" fill="#c4a87a">Oak</text>
+  </g>
+  
+  <!-- Shape 3: Triangle (Maple) -->
+  <g transform="translate(420, 110)">
+    <rect x="0" y="0" width="150" height="180" rx="8" fill="white" stroke="#e0d8c8" stroke-width="1"/>
+    <polygon points="75,25 120,115 30,115" fill="#e8d4a0" stroke="#8a6a3a" stroke-width="2.5"/>
+    <polygon points="75,40 108,105 42,105" fill="none" stroke="#d4c090" stroke-width="1" stroke-dasharray="4,3"/>
+    <circle cx="75" cy="78" r="4" fill="#c4b480"/>
+    <text x="75" y="140" text-anchor="middle" font-family="Georgia" font-size="16" fill="#5a4a3a" font-weight="bold">Triangle</text>
+    <text x="75" y="158" text-anchor="middle" font-family="Georgia" font-size="11" fill="#8a7a6a">50mm base</text>
+    <text x="75" y="173" text-anchor="middle" font-family="Georgia" font-size="10" fill="#c4a87a">Maple</text>
+  </g>
+  
+  <!-- Shape 4: Rectangle (Walnut) -->
+  <g transform="translate(80, 320)">
+    <rect x="0" y="0" width="150" height="180" rx="8" fill="white" stroke="#e0d8c8" stroke-width="1"/>
+    <rect x="20" y="40" width="110" height="65" rx="2" fill="#8a6a4a" stroke="#5a4a2a" stroke-width="2.5"/>
+    <rect x="30" y="48" width="90" height="49" rx="1" fill="none" stroke="#7a5a3a" stroke-width="1" stroke-dasharray="4,3"/>
+    <circle cx="75" cy="72" r="4" fill="#6a4a2a"/>
+    <text x="75" y="140" text-anchor="middle" font-family="Georgia" font-size="16" fill="#5a4a3a" font-weight="bold">Rectangle</text>
+    <text x="75" y="158" text-anchor="middle" font-family="Georgia" font-size="11" fill="#8a7a6a">60 × 30mm</text>
+    <text x="75" y="173" text-anchor="middle" font-family="Georgia" font-size="10" fill="#c4a87a">Walnut</text>
+  </g>
+  
+  <!-- Shape 5: Star (Cherry) -->
+  <g transform="translate(250, 320)">
+    <rect x="0" y="0" width="150" height="180" rx="8" fill="white" stroke="#e0d8c8" stroke-width="1"/>
+    <polygon points="75,25 85,55 115,55 92,72 100,102 75,85 50,102 58,72 35,55 65,55" fill="#c4604a" stroke="#8a3a2a" stroke-width="2.5"/>
+    <polygon points="75,35 83,58 108,58 90,72 96,95 75,82 54,95 60,72 42,58 67,58" fill="none" stroke="#b4504a" stroke-width="1" stroke-dasharray="4,3"/>
+    <circle cx="75" cy="65" r="4" fill="#a4403a"/>
+    <text x="75" y="140" text-anchor="middle" font-family="Georgia" font-size="16" fill="#5a4a3a" font-weight="bold">Star</text>
+    <text x="75" y="158" text-anchor="middle" font-family="Georgia" font-size="11" fill="#8a7a6a">50mm wide</text>
+    <text x="75" y="173" text-anchor="middle" font-family="Georgia" font-size="10" fill="#c4a87a">Cherry</text>
+  </g>
+  
+  <!-- Texture comparison -->
+  <g transform="translate(420, 320)">
+    <rect x="0" y="0" width="340" height="180" rx="8" fill="#f5efe5" stroke="#c4a87a" stroke-width="1"/>
+    <text x="170" y="25" text-anchor="middle" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">Tactile Properties</text>
+    
+    <!-- Texture samples -->
+    <rect x="15" y="40" width="50" height="25" rx="4" fill="#d4a574" stroke="#8a6a3a" stroke-width="1"/>
+    <text x="40" y="57" text-anchor="middle" font-family="Georgia" font-size="8" fill="#5a4a3a">Smooth</text>
+    <text x="80" y="57" font-family="Georgia" font-size="10" fill="#6a5a4a">Beech</text>
+    
+    <rect x="15" y="72" width="50" height="25" rx="4" fill="#c49a6c" stroke="#8a6a3a" stroke-width="1"/>
+    <text x="40" y="89" text-anchor="middle" font-family="Georgia" font-size="8" fill="#5a4a3a">Grain</text>
+    <text x="80" y="89" font-family="Georgia" font-size="10" fill="#6a5a4a">Oak</text>
+    
+    <rect x="15" y="104" width="50" height="25" rx="4" fill="#e8d4a0" stroke="#8a6a3a" stroke-width="1"/>
+    <text x="40" y="121" text-anchor="middle" font-family="Georgia" font-size="8" fill="#5a4a3a">Silky</text>
+    <text x="80" y="121" font-family="Georgia" font-size="10" fill="#6a5a4a">Maple</text>
+    
+    <rect x="180" y="40" width="50" height="25" rx="4" fill="#8a6a4a" stroke="#5a4a2a" stroke-width="1"/>
+    <text x="205" y="57" text-anchor="middle" font-family="Georgia" font-size="8" fill="white">Rich</text>
+    <text x="245" y="57" font-family="Georgia" font-size="10" fill="#6a5a4a">Walnut</text>
+    
+    <rect x="180" y="72" width="50" height="25" rx="4" fill="#c4604a" stroke="#8a3a2a" stroke-width="1"/>
+    <text x="205" y="89" text-anchor="middle" font-family="Georgia" font-size="8" fill="white">Warm</text>
+    <text x="245" y="89" font-family="Georgia" font-size="10" fill="#6a5a4a">Cherry</text>
+    
+    <text x="170" y="155" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a" font-style="italic">Different woods help child</text>
+    <text x="170" y="170" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a" font-style="italic">recognize shapes by touch alone</text>
+  </g>
+  
+  <text x="400" y="585" text-anchor="middle" font-family="Georgia" font-size="11" fill="#ccc">HÌNH DẠNG — Shapes Detail Diagram</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#faf6f0"/>
+  
+  <!-- Title -->
+  <text x="400" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#5a4a3a" font-weight="bold">ĐỔI ĐỔ — Pour &amp; Fill</text>
+  <text x="400" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#8a7a6a" font-style="italic">Practical Life: Pouring Precision Set</text>
+  
+  <!-- Wooden Tray -->
+  <rect x="180" y="380" width="440" height="140" rx="4" fill="#c4956a" stroke="#8b6914" stroke-width="2"/>
+  <rect x="190" y="390" width="420" height="120" rx="2" fill="#d4a574" stroke="#a0784c" stroke-width="1"/>
+  <!-- Tray lip -->
+  <rect x="175" y="375" width="450" height="10" rx="3" fill="#b8864e" stroke="#8b6914" stroke-width="1.5"/>
+  
+  <!-- Narrow Neck Pitcher (left) -->
+  <g transform="translate(260, 200)">
+    <!-- Body -->
+    <path d="M-30,100 Q-40,60 -35,20 Q-30,-10 -15,-30 L15,-30 Q30,-10 35,20 Q40,60 30,100 Z" fill="#e8ddd0" stroke="#a09080" stroke-width="1.5"/>
+    <!-- Interior glaze hint -->
+    <path d="M-25,80 Q-30,50 -28,20 Q-25,0 -12,-15 L12,-15 Q25,0 28,20 Q30,50 25,80 Z" fill="#f0e8dc" opacity="0.5"/>
+    <!-- Narrow neck -->
+    <rect x="-10" y="-35" width="20" height="8" rx="2" fill="#ddd0c0" stroke="#a09080" stroke-width="1"/>
+    <!-- Spout -->
+    <path d="M-10,-35 Q-15,-45 -20,-42" fill="none" stroke="#a09080" stroke-width="1.5"/>
+    <!-- Handle -->
+    <path d="M35,20 Q55,20 55,55 Q55,80 35,80" fill="none" stroke="#a09080" stroke-width="3"/>
+    <!-- Base -->
+    <ellipse cx="0" cy="100" rx="32" ry="6" fill="#c4b8a8"/>
+    <text x="0" y="125" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#8a7a6a">Narrow Neck</text>
+    <text x="0" y="138" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#aaa">Hard Mode</text>
+  </g>
+  
+  <!-- Wide Mouth Pitcher (right) -->
+  <g transform="translate(540, 200)">
+    <!-- Body -->
+    <path d="M-35,100 Q-45,60 -40,20 Q-35,-10 -25,-25 L25,-25 Q35,-10 40,20 Q45,60 35,100 Z" fill="#e8ddd0" stroke="#a09080" stroke-width="1.5"/>
+    <!-- Interior glaze -->
+    <path d="M-30,80 Q-35,50 -33,20 Q-30,0 -20,-10 L20,-10 Q30,0 33,20 Q35,50 30,80 Z" fill="#f0e8dc" opacity="0.5"/>
+    <!-- Wide mouth -->
+    <ellipse cx="0" cy="-25" rx="25" ry="5" fill="#ddd0c0" stroke="#a09080" stroke-width="1.5"/>
+    <!-- Spout -->
+    <path d="M-25,-25 Q-30,-35 -35,-32" fill="none" stroke="#a09080" stroke-width="1.5"/>
+    <!-- Handle -->
+    <path d="M40,20 Q60,20 60,55 Q60,80 40,80" fill="none" stroke="#a09080" stroke-width="3"/>
+    <!-- Base -->
+    <ellipse cx="0" cy="100" rx="37" ry="6" fill="#c4b8a8"/>
+    <text x="0" y="125" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#8a7a6a">Wide Mouth</text>
+    <text x="0" y="138" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#aaa">Easy Mode</text>
+  </g>
+  
+  <!-- Glass Cup (left-center) -->
+  <g transform="translate(350, 310)">
+    <path d="M-20,0 L-15,50 Q-15,55 0,55 Q15,55 15,50 L20,0 Z" fill="#e8f4f8" stroke="#a0c0d0" stroke-width="1.5" opacity="0.7"/>
+    <path d="M-18,5 Q-14,48 0,50 Q14,48 18,5 Z" fill="#d0e8f0" opacity="0.3"/>
+    <text x="0" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#aaa">Glass Cup</text>
+  </g>
+  
+  <!-- Glass Cup (right-center) -->
+  <g transform="translate(450, 310)">
+    <path d="M-20,0 L-15,50 Q-15,55 0,55 Q15,55 15,50 L20,0 Z" fill="#e8f4f8" stroke="#a0c0d0" stroke-width="1.5" opacity="0.7"/>
+    <path d="M-18,5 Q-14,48 0,50 Q14,48 18,5 Z" fill="#d0e8f0" opacity="0.3"/>
+    <text x="0" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#aaa">Glass Cup</text>
+  </g>
+  
+  <!-- Decorative water drops -->
+  <circle cx="380" cy="260" r="3" fill="#a0d0e0" opacity="0.6"/>
+  <circle cx="420" cy="275" r="2" fill="#a0d0e0" opacity="0.5"/>
+  <circle cx="400" cy="250" r="2.5" fill="#a0d0e0" opacity="0.4"/>
+  
+  <!-- Labels -->
+  <text x="400" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#aaa">2 Ceramic Pitchers · 2 Glass Cups · 1 Wooden Tray with Raised Lip</text>
+  <text x="400" y="580" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c4a87a">Ages 3-4 · Practical Life · Hand-Eye Coordination</text>
+</svg>

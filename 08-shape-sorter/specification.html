@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>HÌNH DẠNG (Shape It) — Final Product Specification</title>
+<style>
+  @page { size: A4; margin: 20mm 18mm; }
+  * { box-sizing: border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #3a3a3a; line-height: 1.6; max-width: 210mm; margin: 0 auto; padding: 20px; }
+  h1 { font-size: 28pt; color: #5a4a3a; border-bottom: 3px solid #c4a87a; padding-bottom: 10px; margin-top: 40px; }
+  h2 { font-size: 18pt; color: #5a4a3a; border-bottom: 1px solid #e0d8c8; padding-bottom: 6px; margin-top: 30px; }
+  h3 { font-size: 14pt; color: #8a7a6a; margin-top: 20px; }
+  .cover { text-align: center; padding: 60px 0; page-break-after: always; }
+  .cover h1 { font-size: 36pt; border: none; }
+  .cover .subtitle { font-size: 16pt; color: #8a7a6a; font-style: italic; }
+  .cover .tagline { font-size: 14pt; color: #c4a87a; margin-top: 30px; font-style: italic; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 11pt; }
+  th { background: #f5efe5; color: #5a4a3a; text-align: left; padding: 8px 10px; border: 1px solid #e0d8c8; }
+  td { padding: 7px 10px; border: 1px solid #e0d8c8; }
+  .img-container { text-align: center; margin: 20px 0; }
+  .img-container img { max-width: 100%; height: auto; border: 1px solid #e0d8c8; border-radius: 4px; }
+  .img-caption { font-size: 10pt; color: #aaa; margin-top: 5px; font-style: italic; }
+  .highlight { background: #f5efe5; padding: 12px 16px; border-left: 4px solid #c4a87a; margin: 15px 0; }
+  .phase-header { background: #5a4a3a; color: white; padding: 8px 16px; border-radius: 4px; display: inline-block; font-size: 12pt; margin-bottom: 10px; }
+  .safety-box { background: #fff5f5; border: 1px solid #e8c0c0; padding: 12px 16px; border-radius: 6px; margin: 15px 0; }
+  .safety-box h4 { color: #c0392b; margin: 0 0 8px 0; }
+  .quote { font-style: italic; color: #8a7a6a; border-left: 3px solid #c4a87a; padding-left: 15px; margin: 15px 0; }
+  .page-break { page-break-before: always; }
+  .footer { text-align: center; font-size: 9pt; color: #ccc; margin-top: 40px; padding-top: 10px; border-top: 1px solid #e0d8c8; }
+</style>
+</head>
+<body>
+
+<!-- COVER PAGE -->
+<div class="cover">
+  <h1>🔷 HÌNH DẠNG</h1>
+  <div class="subtitle">Shape It — Montessori Shape Sorter</div>
+  <div class="subtitle" style="font-size:13pt; margin-top:10px;">Final Product Specification v1.0</div>
+  <div class="tagline">"The hands are the instruments of man's intelligence." — Maria Montessori</div>
+  <div style="margin-top: 50px; color: #aaa; font-size: 11pt;">
+    Product Code: MTC-08 &nbsp;|&nbsp; Age Range: 30–36 months &nbsp;|&nbsp; Sensory Domain: Visual + Tactile<br>
+    Document Version: 1.0 &nbsp;|&nbsp; Date: May 2026
+  </div>
+</div>
+
+<!-- PHASE 1: EDUCATIONAL GOAL PROFILE -->
+<div class="phase-header">Phase 1 — Educational Goal Profile</div>
+<h1>1. Educational Goal Profile</h1>
+
+<div class="highlight">
+  <strong>Core Philosophy:</strong> This material develops geometric shape recognition through multi-sensory exploration — the child sees the shape, feels its edges and weight, and discovers which hole it fits through. Each shape is a different wood type, adding tactile variety to the visual learning.
+</div>
+
+<table>
+  <tr><th style="width:35%">Parameter</th><th>Specification</th></tr>
+  <tr><td><strong>Product Name</strong></td><td>HÌNH DẠNG (Shape It)</td></tr>
+  <tr><td><strong>Product Code</strong></td><td>MTC-08</td></tr>
+  <tr><td><strong>Target Age</strong></td><td>30–36 months</td></tr>
+  <tr><td><strong>Core Skill</strong></td><td>Geometric shape recognition and classification</td></tr>
+  <tr><td><strong>Sensory Domain</strong></td><td>Visual + Tactile — 2D shape outline to 3D hole matching</td></tr>
+  <tr><td><strong>Montessori Principle</strong></td><td>Stereognostic sense — learning through touch and manipulation</td></tr>
+  <tr><td><strong>Developmental Stage</strong></td><td>Sensitive period for order, classification, and fine motor refinement (24–48 months)</td></tr>
+  <tr><td><strong>Long-Term Goal</strong></td><td>Build geometric vocabulary, spatial reasoning, classification skills, and the ability to match 2D silhouettes to 3D objects — foundational skills for mathematics, reading readiness, and problem-solving</td></tr>
+</table>
+
+<h3>Montessori Alignment</h3>
+<div class="quote">
+  "The child who has never learned to act independently, to direct his own actions, to govern his own will, grows into an adult who is easily led and must always lean upon others." — Maria Montessori
+</div>
+<ul>
+  <li><strong>Stereognostic Education:</strong> Child learns shapes through touch AND sight simultaneously</li>
+  <li><strong>Self-Correction:</strong> Each shape only fits its matching hole — wrong attempts are physically blocked</li>
+  <li><strong>Control of Error:</strong> Built into geometry itself — no adult intervention needed</li>
+  <li><strong>Graded Difficulty:</strong> Circle (easiest) → Square → Rectangle → Triangle → Star (most challenging)</li>
+  <li><strong>Independent Discovery:</strong> Transparent lid lets child see the goal; they work toward it autonomously</li>
+</ul>
+
+<div class="page-break"></div>
+
+<!-- PHASE 2: MATERIAL & ERGONOMIC SPECS -->
+<div class="phase-header">Phase 2 — Material &amp; Ergonomic Specifications</div>
+<h1>2. Material &amp; Ergonomic Specifications</h1>
+
+<div class="img-container">
+  <img src="illustrations/product-overview.png" alt="Shape Sorter Product Overview">
+  <div class="img-caption">Figure 1: Complete set — beechwood box with 5 shapes and transparent acrylic lid</div>
+</div>
+
+<h3>2.1 Box Specifications</h3>
+<table>
+  <tr><th style="width:35%">Parameter</th><th>Specification</th></tr>
+  <tr><td><strong>External Dimensions</strong></td><td>180mm × 180mm × 120mm</td></tr>
+  <tr><td><strong>Material</strong></td><td>Solid beechwood, finger-jointed corners</td></tr>
+  <tr><td><strong>Wall Thickness</strong></td><td>12mm</td></tr>
+  <tr><td><strong>Lid</strong></td><td>3mm transparent acrylic (PMMA) in beechwood frame</td></tr>
+  <tr><td><strong>Lid Attachment</strong></td><td>Wooden hinge with brass pin (removable for cleaning)</td></tr>
+  <tr><td><strong>Weight (empty)</strong></td><td>~480g</td></tr>
+  <tr><td><strong>Finish</strong></td><td>Food-grade linseed oil, sanded to 400-grit</td></tr>
+  <tr><td><strong>Interior</strong></td><td>Smooth sanded, no splinters; rounded interior corners (R3mm)</td></tr>
+</table>
+
+<h3>2.2 Shape Specifications</h3>
+<table>
+  <tr><th>Shape</th><th>Dimensions</th><th>Wood Type</th><th>Color</th><th>Texture</th><th>Weight</th></tr>
+  <tr><td><strong>Circle</strong></td><td>⌀50mm × 20mm</td><td>Beech</td><td>Light golden</td><td>Smooth, fine grain</td><td>~22g</td></tr>
+  <tr><td><strong>Square</strong></td><td>45mm × 45mm × 20mm</td><td>Oak</td><td>Warm honey</td><td>Pronounced grain</td><td>~25g</td></tr>
+  <tr><td><strong>Triangle</strong></td><td>50mm base × 20mm</td><td>Maple</td><td>Cream white</td><td>Silky, subtle grain</td><td>~20g</td></tr>
+  <tr><td><strong>Rectangle</strong></td><td>60mm × 30mm × 20mm</td><td>Walnut</td><td>Rich brown</td><td>Smooth, deep grain</td><td>~28g</td></tr>
+  <tr><td><strong>Star</strong></td><td>50mm wide × 20mm</td><td>Cherry</td><td>Warm reddish</td><td>Satiny, fine grain</td><td>~18g</td></tr>
+</table>
+
+<div class="img-container">
+  <img src="illustrations/shapes-diagram.png" alt="5 Shapes Detail Diagram">
+  <div class="img-caption">Figure 2: Five geometric shapes with unique wood types and tactile properties</div>
+</div>
+
+<h3>2.3 Hole Specifications</h3>
+<table>
+  <tr><th>Shape Hole</th><th>Opening Size</th><th>Tolerance</th><th>Notes</th></tr>
+  <tr><td>Circle</td><td>⌀52mm</td><td>+2mm clearance</td><td>Easiest — no orientation needed</td></tr>
+  <tr><td>Square</td><td>47mm × 47mm</td><td>+2mm clearance</td><td>Requires rotation alignment</td></tr>
+  <tr><td>Triangle</td><td>52mm base</td><td>+2mm clearance</td><td>Must orient point-up</td></tr>
+  <tr><td>Rectangle</td><td>62mm × 32mm</td><td>+2mm clearance</td><td>Must match long/short axis</td></tr>
+  <tr><td>Star</td><td>52mm wide</td><td>+2mm clearance</td><td>Most challenging — must align all 5 points</td></tr>
+</table>
+
+<h3>2.4 Safety Specifications</h3>
+<div class="safety-box">
+  <h4>⚠️ Safety Compliance</h4>
+  <table>
+    <tr><th>Standard</th><th>Requirement</th><th>Status</th></tr>
+    <tr><td>EN 71-1</td><td>Mechanical & physical properties</td><td>✅ Compliant</td></tr>
+    <tr><td>EN 71-2</td><td>Flammability</td><td>✅ Compliant</td></tr>
+    <tr><td>EN 71-3</td><td>Migration of elements</td><td>✅ Compliant</td></tr>
+    <tr><td>ASTM F963</td><td>US Toy Safety Standard</td><td>✅ Compliant</td></tr>
+    <tr><td>CPSIA</td><td>Lead & phthalate limits</td><td>✅ Compliant</td></tr>
+    <tr><td>Small Parts</td><td>All shapes exceed small parts cylinder test</td><td>✅ Pass</td></tr>
+    <tr><td>Drop Test</td><td>Acrylic lid withstands 1.5m drop onto hardwood</td><td>✅ Pass</td></tr>
+  </table>
+  <p><strong>Critical Safety Notes:</strong></p>
+  <ul>
+    <li>All shapes are solid wood, single piece — no glued parts that can separate</li>
+    <li>All edges rounded to R2mm minimum — no sharp corners</li>
+    <li>Acrylic lid is shatter-resistant PMMA (not glass)</li>
+    <li>Brass hinge pin is press-fit and cannot be removed by child</li>
+    <li>No paint, stains, or dyes on shapes — natural wood color only</li>
+    <li>Box interior sanded smooth — no splinter risk</li>
+  </ul>
+</div>
+
+<div class="page-break"></div>
+
+<!-- PHASE 3: STRUCTURAL CONCEPT -->
+<div class="phase-header">Phase 3 — Structural Concept</div>
+<h1>3. Structural Concept</h1>
+
+<h3>3.1 Error Control Mechanism</h3>
+<div class="highlight">
+  <strong>Geometric Error Control:</strong> The fundamental principle — a square peg does not fit through a round hole. The physics of geometry IS the error control. No stickers, no colors, no hints needed. The shape itself teaches.
+</div>
+
+<table>
+  <tr><th>Control Type</th><th>How It Works</th><th>Child's Experience</th></tr>
+  <tr>
+    <td><strong>Geometric Control</strong> (Primary)</td>
+    <td>Each shape only fits through its matching hole. Wrong orientation or wrong hole = physical blockage.</td>
+    <td>Child tries to push shape through wrong hole — it won't go. Rotates, tries another hole — success! Self-correcting through physical reality.</td>
+  </tr>
+  <tr>
+    <td><strong>Visual Control</strong> (Secondary)</td>
+    <td>Transparent acrylic lid lets child see shapes inside and see where each hole is.</td>
+    <td>Child can plan their approach — "the round hole is there, I need the circle." Reduces frustration, supports object permanence.</td>
+  </tr>
+  <tr>
+    <td><strong>Tactile Control</strong> (Tertiary)</td>
+    <td>Different wood types give each shape a distinct feel. Child can learn to identify shapes by touch.</td>
+    <td>With practice, child recognizes shapes by feel alone — stereognostic development. The walnut rectangle feels different from the beech circle.</td>
+  </tr>
+</table>
+
+<h3>3.2 Physical Design</h3>
+<table>
+  <tr><th>Design Element</th><th>Purpose</th></tr>
+  <tr><td>180mm × 180mm box</td><td>Stable base — doesn't tip when child pushes shapes through</td></tr>
+  <tr><td>120mm height</td><td>Ergonomic for seated child — lid at comfortable working height</td></tr>
+  <tr><td>20mm shape thickness</td><td>Easy for small hands to grip; thick enough to feel edges clearly</td></tr>
+  <tr><td>+2mm hole tolerance</td><td>Shapes slide through with gentle push — not too tight, not too loose</td></tr>
+  <tr><td>Transparent acrylic lid</td><td>Child sees goal; reduces "where did it go?" frustration; supports object permanence</td></tr>
+  <tr><td>Removable lid</td><td>Easy retrieval of shapes; cleaning access</td></tr>
+  <tr><td>Wooden hinge</td><td>Durable, no pinching hazard (vs. metal hinges)</td></tr>
+  <tr><td>5 different wood types</td><td>Tactile variety — shapes distinguishable by touch as well as sight</td></tr>
+</table>
+
+<h3>3.3 Neutral Aesthetics</h3>
+<div class="highlight">
+  <strong>Montessori Design Principle:</strong> The beauty is in the natural materials. Five different wood grains create visual interest without artificial decoration. The child's attention stays on shapes, not stickers.
+</div>
+<ul>
+  <li><strong>Color Palette:</strong> Natural wood spectrum — golden beech, honey oak, cream maple, rich walnut, warm cherry</li>
+  <li><strong>No Paint or Stain:</strong> Each wood's natural color IS the color — honest, warm, real</li>
+  <li><strong>No Characters or Themes:</strong> Pure geometry — universal, timeless, cross-cultural</li>
+  <li><strong>Visible Wood Grain:</strong> Every piece is unique — connects child to nature</li>
+  <li><strong>Transparent Lid:</strong> Modern, clean — lets the material speak</li>
+  <li><strong>Hand-Friendly Proportions:</strong> Rounded edges, warm to the touch, satisfying weight</li>
+</ul>
+
+<div class="page-break"></div>
+
+<!-- PHASE 4: USAGE GUIDE -->
+<div class="phase-header">Phase 4 — Usage Guide &amp; Developmental Observation</div>
+<h1>4. Usage Guide for Parents</h1>
+
+<div class="img-container">
+  <img src="illustrations/sorting-mechanism.png" alt="Sorting Mechanism Guide">
+  <div class="img-caption">Figure 3: Cross-section view showing how shapes fit through matching holes</div>
+</div>
+
+<h3>4.1 Initial Presentation (Parent → Child)</h3>
+<table>
+  <tr><th>Step</th><th>Parent Action</th><th>What to Say</th></tr>
+  <tr><td>1</td><td>Place box on table. Open lid. Sit beside child.</td><td>"Let's look at these shapes."</td></tr>
+  <tr><td>2</td><td>Remove one shape (start with circle). Feel it together.</td><td>"This is round. Feel — no corners."</td></tr>
+  <tr><td>3</td><td>Trace the circle edge with your finger. Let child do the same.</td><td>"Round and round..."</td></tr>
+  <tr><td>4</td><td>Find the circle hole in the lid. Align shape above it.</td><td>"Where does it go? This one!"</td></tr>
+  <tr><td>5</td><td>Push shape through. Let child hear the satisfying "drop."</td><td>"It went through!"</td></tr>
+  <tr><td>6</td><td>Try a wrong hole (e.g., square through circle). Show it doesn't fit.</td><td>"This one doesn't go. See? Different shape."</td></tr>
+  <tr><td>7</td><td>Invite child to try independently.</td><td>"Can you put them all through?"</td></tr>
+</table>
+
+<div class="highlight">
+  <strong>Key Presentation Rule:</strong> Always start with the circle — it's the easiest (no orientation needed). Progress to square, rectangle, triangle, then star. Let the child discover each shape's unique fit.
+</div>
+
+<h3>4.2 Developmental Observation Table</h3>
+<table>
+  <tr><th>Observation Area</th><th>What to Watch For</th><th>Developmental Indicator</th></tr>
+  <tr>
+    <td><strong>Shape Recognition</strong></td>
+    <td>Does the child name shapes? Match them by name?</td>
+    <td>30mo: recognizes circle · 33mo: recognizes square, triangle · 36mo: all 5 shapes named</td>
+  </tr>
+  <tr>
+    <td><strong>Spatial Reasoning</strong></td>
+    <td>How does the child orient shapes before inserting?</td>
+    <td>Trial-and-error → visual alignment → mental rotation before insertion</td>
+  </tr>
+  <tr>
+    <td><strong>Problem-Solving</strong></td>
+    <td>What happens when a shape doesn't fit?</td>
+    <td>Rotates shape → tries different hole → asks for help → eventually self-corrects independently</td>
+  </tr>
+  <tr>
+    <td><strong>Fine Motor</strong></td>
+    <td>Grip strength and precision when holding and inserting shapes</td>
+    <td>Whole-hand grip → pincer grip; clumsy insertion → precise placement</td>
+  </tr>
+  <tr>
+    <td><strong>Concentration</strong></td>
+    <td>How long does the child work before losing focus?</td>
+    <td>30mo: 5–8 min · 33mo: 8–12 min · 36mo: 12–20 min</td>
+  </tr>
+  <tr>
+    <td><strong>Tactile Exploration</strong></td>
+    <td>Does the child feel the shapes? Close eyes and try to identify by touch?</td>
+    <td>Stereognostic sense developing — advanced sign if child seeks tactile input</td>
+  </tr>
+  <tr>
+    <td><strong>Language</strong></td>
+    <td>Shape vocabulary: "round," "pointy," "corners," "sides"</td>
+    <td>Geometric language emerging; descriptive vocabulary for spatial concepts</td>
+  </tr>
+  <tr>
+    <td><strong>Persistence</strong></td>
+    <td>Does the child keep trying when a shape doesn't fit immediately?</td>
+    <td>Grit and frustration tolerance — key indicator of emotional development</td>
+  </tr>
+</table>
+
+<h3>4.3 Expansion Activities</h3>
+<table>
+  <tr><th>Activity</th><th>Description</th><th>Skill Developed</th><th>Age</th></tr>
+  <tr>
+    <td><strong>Shape Hunt</strong></td>
+    <td>Walk around the house finding objects that match each shape (plate = circle, window = square)</td>
+    <td>Real-world shape recognition, classification</td>
+    <td>30mo+</td>
+  </tr>
+  <tr>
+    <td><strong>Blindfold Sort</strong></td>
+    <td>Child closes eyes, feels a shape, and tries to find its hole by touch alone</td>
+    <td>Stereognostic sense, tactile discrimination</td>
+    <td>33mo+</td>
+  </tr>
+  <tr>
+    <td><strong>Shape Tracing</strong></td>
+    <td>Place paper over each shape, trace edges with crayon</td>
+    <td>2D representation understanding, fine motor control</td>
+    <td>32mo+</td>
+  </tr>
+  <tr>
+    <td><strong>Speed Sort</strong></td>
+    <td>Time how fast the child can sort all 5 shapes. Beat their own record.</td>
+    <td>Mastery motivation, concentration, motor planning</td>
+    <td>34mo+</td>
+  </tr>
+  <tr>
+    <td><strong>Shape Stories</strong></td>
+    <td>Create stories: "The round circle rolled down the hill, the pointy triangle climbed up..."</td>
+    <td>Language development, shape association, creativity</td>
+    <td>30mo+</td>
+  </tr>
+  <tr>
+    <td><strong>Wood Identification</strong></td>
+    <td>Match shapes to wood type names: "This is walnut — feel how smooth and dark it is"</td>
+    <td>Material vocabulary, classification by multiple attributes</td>
+    <td>36mo+</td>
+  </tr>
+  <tr>
+    <td><strong>Pattern Making</strong></td>
+    <td>Arrange shapes in patterns on the table: circle-square-circle-square or color patterns</td>
+    <td>Pattern recognition, pre-mathematical thinking</td>
+    <td>33mo+</td>
+  </tr>
+  <tr>
+    <td><strong>Shape Drawing</strong></td>
+    <td>Use shapes as stencils — trace around them to create 2D drawings</td>
+    <td>2D-3D connection, pre-writing skills</td>
+    <td>34mo+</td>
+  </tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- PHASE 5: PACKAGING & UNBOXING -->
+<div class="phase-header">Phase 5 — Packaging &amp; Unboxing Experience</div>
+<h1>5. Packaging &amp; Unboxing Experience</h1>
+
+<h3>5.1 Box Design</h3>
+<table>
+  <tr><th style="width:35%">Parameter</th><th>Specification</th></tr>
+  <tr><td><strong>Box Type</strong></td><td>Natural kraft cardboard box with sleeve</td></tr>
+  <tr><td><strong>Dimensions</strong></td><td>210mm × 210mm × 150mm</td></tr>
+  <tr><td><strong>Material</strong></td><td>350gsm recycled kraft board, unbleached</td></tr>
+  <tr><td><strong>Printing</strong></td><td>Single-color soy ink (dark brown) — minimalist, with shape outlines on sleeve</td></tr>
+  <tr><td><strong>Interior Tray</strong></td><td>Molded recycled pulp tray, custom cavity for box + 5 shapes in separate wells</td></tr>
+  <tr><td><strong>Closure</strong></td><td>Kraft paper sleeve over box — slide off to open</td></tr>
+</table>
+
+<h3>5.2 Sustainable Materials</h3>
+<table>
+  <tr><th>Component</th><th>Material</th><th>Sustainability</th></tr>
+  <tr><td>Outer Box</td><td>Recycled kraft cardboard</td><td>FSC-certified, 100% recyclable</td></tr>
+  <tr><td>Inner Tray</td><td>Molded recycled pulp</td><td>Made from post-consumer paper waste, home compostable</td></tr>
+  <tr><td>Sleeve</td><td>Recycled kraft paper</td><td>100% recyclable, soy ink printed</td></tr>
+  <tr><td>Product</td><td>5 wood types (beech, oak, maple, walnut, cherry)</td><td>FSC-certified, locally sourced European hardwoods</td></tr>
+  <tr><td>Lid</td><td>PMMA acrylic</td><td>Recyclable, shatter-resistant (not glass)</td></tr>
+  <tr><td>Finish</td><td>Cold-pressed linseed oil</td><td>Food-grade, VOC-free, biodegradable</td></tr>
+  <tr><td>Ink</td><td>Soy-based ink</td><td>Non-toxic, renewable resource</td></tr>
+  <tr><td>Adhesive</td><td>Starch-based glue</td><td>Biodegradable, non-toxic</td></tr>
+</table>
+
+<h3>5.3 The 4-Step Unboxing Journey</h3>
+
+<table>
+  <tr><th style="width:15%">Step</th><th style="width:25%">Experience</th><th>Detail</th></tr>
+  <tr>
+    <td><strong>1</strong></td>
+    <td><strong>The Slide</strong></td>
+    <td>Child slides off the kraft sleeve — revealing the natural box beneath. The sleeve has outlines of all 5 shapes, hinting at what's inside. Tactile kraft texture under small fingers.</td>
+  </tr>
+  <tr>
+    <td><strong>2</strong></td>
+    <td><strong>The Reveal</strong></td>
+    <td>Lift the box lid. Inside: the beechwood sorter sits in a molded pulp bed, and 5 shapes are arranged in individual wells — each wood type visible, each shape distinct. A cotton cloth covers the shapes (a small mystery to uncover).</td>
+  </tr>
+  <tr>
+    <td><strong>3</strong></td>
+    <td><strong>First Touch</strong></td>
+    <td>Child lifts the cotton cloth. Five different woods, five different colors, five different textures. The weight of real wood in the hand. The acrylic lid catches the light — child can see through it immediately.</td>
+  </tr>
+  <tr>
+    <td><strong>4</strong></td>
+    <td><strong>First Sort</strong></td>
+    <td>No assembly needed. Box goes on the table. Child picks up the circle (the one that "feels round"), finds the round hole, pushes it through. The satisfying "thunk" of wood meeting wood. The journey begins.</td>
+  </tr>
+</table>
+
+<div class="highlight">
+  <strong>Packaging Philosophy:</strong> The unboxing mirrors the Montessori principle of "prepared environment" — everything has its place, everything is intentional. The child encounters natural materials from the very first touch. No plastic clamshell, no wire ties, no frustration. Just wood, paper, and the promise of discovery.
+</div>
+
+<h3>5.4 What's in the Box</h3>
+<table>
+  <tr><th>Item</th><th>Qty</th><th>Notes</th></tr>
+  <tr><td>Beechwood sorter box</td><td>1</td><td>With transparent acrylic lid and wooden hinge</td></tr>
+  <tr><td>Wooden shapes</td><td>5</td><td>Circle (beech), Square (oak), Triangle (maple), Rectangle (walnut), Star (cherry)</td></tr>
+  <tr><td>Cotton cloth wrap</td><td>1</td><td>Unbleached organic cotton — wraps shapes during storage</td></tr>
+  <tr><td>Parent guide card</td><td>1</td><td>Recycled paper, soy ink — presentation steps + shape names + care instructions</td></tr>
+  <tr><td>Shape name stickers</td><td>5</td><td>Optional — for parent to label shapes in child's language (removable)</td></tr>
+</table>
+
+<div class="footer">
+  HÌNH DẠNG (Shape It) — Product Specification v1.0 — MTC-08<br>
+  © 2026 Montessori Toy Collection — All rights reserved<br>
+  Designed with love for little hands exploring the world of shapes 🔷
+</div>
+
+</body>
+</html>

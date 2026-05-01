@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#faf6f0"/>
+  
+  <!-- Title -->
+  <text x="400" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#5a4a3a" font-weight="bold">Error Control Scenarios</text>
+  <text x="400" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#8a7a6a">Visual feedback teaches self-correction without adult intervention</text>
+  
+  <!-- Scenario 1: Too Fast Pour -->
+  <g transform="translate(50, 90)">
+    <rect x="0" y="0" width="220" height="230" rx="8" fill="#fff5f5" stroke="#e8c0c0" stroke-width="1.5"/>
+    <text x="110" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#c0392b" font-weight="bold">⚠ Scenario A: Too Fast</text>
+    
+    <!-- Tray with overflow -->
+    <rect x="20" y="140" width="180" height="60" rx="3" fill="#c4956a" stroke="#8b6914" stroke-width="1"/>
+    <rect x="25" y="145" width="170" height="50" rx="2" fill="#d4a574"/>
+    
+    <!-- Water overflowing -->
+    <path d="M60,135 Q50,130 45,140 Q40,150 50,155" fill="#a0d0e0" opacity="0.6"/>
+    <path d="M160,135 Q170,130 175,140 Q180,150 170,155" fill="#a0d0e0" opacity="0.6"/>
+    <!-- Splash drops -->
+    <circle cx="40" cy="135" r="3" fill="#a0d0e0" opacity="0.5"/>
+    <circle cx="175" cy="138" r="2.5" fill="#a0d0e0" opacity="0.5"/>
+    <circle cx="55" cy="128" r="2" fill="#a0d0e0" opacity="0.4"/>
+    <circle cx="165" cy="130" r="2" fill="#a0d0e0" opacity="0.4"/>
+    
+    <!-- Pitcher pouring fast -->
+    <g transform="translate(90, 70) rotate(-50, 30, 40)">
+      <path d="M15,15 L12,65 Q12,70 30,70 Q48,70 48,65 L45,15" fill="#e8ddd0" stroke="#a09080" stroke-width="1.2"/>
+    </g>
+    <!-- Fast stream -->
+    <path d="M65,95 Q55,110 60,135" fill="none" stroke="#70b8d0" stroke-width="3"/>
+    
+    <!-- Cup overflowing -->
+    <path d="M90,120 L95,160 Q95,165 115,165 Q135,165 135,160 L140,120" fill="#e8f4f8" stroke="#a0c0d0" stroke-width="1"/>
+    <path d="M95,125 Q115,118 135,125" fill="#a0d0e0" opacity="0.5"/>
+    
+    <text x="110" y="215" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#c0392b">Water spills onto tray</text>
+    <text x="110" y="228" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Child sees: "I poured too fast"</text>
+  </g>
+  
+  <!-- Scenario 2: Correct Pour -->
+  <g transform="translate(290, 90)">
+    <rect x="0" y="0" width="220" height="230" rx="8" fill="#f0f8f0" stroke="#a0c0a0" stroke-width="1.5"/>
+    <text x="110" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#27ae60" font-weight="bold">✓ Scenario B: Just Right</text>
+    
+    <!-- Tray clean -->
+    <rect x="20" y="140" width="180" height="60" rx="3" fill="#c4956a" stroke="#8b6914" stroke-width="1"/>
+    <rect x="25" y="145" width="170" height="50" rx="2" fill="#d4a574"/>
+    
+    <!-- Pitcher tilted correctly -->
+    <g transform="translate(70, 70) rotate(-30, 30, 40)">
+      <path d="M15,15 L12,65 Q12,70 30,70 Q48,70 48,65 L45,15" fill="#e8ddd0" stroke="#a09080" stroke-width="1.2"/>
+    </g>
+    <!-- Gentle stream -->
+    <path d="M75,100 Q70,115 80,135" fill="none" stroke="#70b8d0" stroke-width="1.5"/>
+    
+    <!-- Cup filling nicely -->
+    <path d="M90,120 L95,160 Q95,165 115,165 Q135,165 135,160 L140,120" fill="#e8f4f8" stroke="#a0c0d0" stroke-width="1"/>
+    <path d="M98,135 Q115,130 132,135 L130,158 Q115,162 100,158 Z" fill="#a0d0e0" opacity="0.4"/>
+    
+    <text x="110" y="215" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#27ae60">Water fills cup evenly</text>
+    <text x="110" y="228" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Child feels: "I control the flow"</text>
+  </g>
+  
+  <!-- Scenario 3: Narrow Neck Challenge -->
+  <g transform="translate(530, 90)">
+    <rect x="0" y="0" width="220" height="230" rx="8" fill="#f5f0ff" stroke="#c0a0e0" stroke-width="1.5"/>
+    <text x="110" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#8e44ad" font-weight="bold">◆ Scenario C: Narrow Neck</text>
+    
+    <!-- Tray -->
+    <rect x="20" y="140" width="180" height="60" rx="3" fill="#c4956a" stroke="#8b6914" stroke-width="1"/>
+    <rect x="25" y="145" width="170" height="50" rx="2" fill="#d4a574"/>
+    
+    <!-- Narrow neck pitcher -->
+    <g transform="translate(70, 65)">
+      <path d="M0,10 Q-8,30 -5,60 Q-3,75 15,75 Q33,75 35,60 Q38,30 30,10 Z" fill="#e8ddd0" stroke="#a09080" stroke-width="1.2"/>
+      <!-- Very narrow neck -->
+      <rect x="10" y="2" width="10" height="12" rx="2" fill="#ddd0c0" stroke="#a09080" stroke-width="1"/>
+    </g>
+    <!-- Thin controlled stream -->
+    <path d="M82,80 Q80,95 85,130" fill="none" stroke="#70b8d0" stroke-width="1"/>
+    
+    <!-- Cup with partial fill -->
+    <path d="M95,120 L100,160 Q100,165 115,165 Q130,165 130,160 L135,120" fill="#e8f4f8" stroke="#a0c0d0" stroke-width="1"/>
+    <path d="M103,145 Q115,140 127,145 L125,158 Q115,161 105,158 Z" fill="#a0d0e0" opacity="0.3"/>
+    
+    <text x="110" y="215" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#8e44ad">Narrow neck = slower flow</text>
+    <text x="110" y="228" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#8a7a6a">Built-in flow rate control</text>
+  </g>
+  
+  <!-- Bottom Explanation -->
+  <rect x="50" y="350" width="700" height="210" rx="8" fill="#f5efe5" stroke="#c4a87a" stroke-width="1.5"/>
+  <text x="400" y="380" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#5a4a3a" font-weight="bold">How Error Control Works</text>
+  
+  <text x="90" y="410" font-family="Georgia, serif" font-size="12" fill="#5a4a3a" font-weight="bold">Visual Feedback:</text>
+  <text x="90" y="430" font-family="Georgia, serif" font-size="11" fill="#8a7a6a">• Overflow water is immediately visible on the tray</text>
+  <text x="90" y="448" font-family="Georgia, serif" font-size="11" fill="#8a7a6a">• No adult correction needed — the tray shows the error</text>
+  <text x="90" y="466" font-family="Georgia, serif" font-size="11" fill="#8a7a6a">• Child self-corrects: "Too much water spilled — slow down"</text>
+  
+  <text x="90" y="496" font-family="Georgia, serif" font-size="12" fill="#5a4a3a" font-weight="bold">Spout Design:</text>
+  <text x="90" y="516" font-family="Georgia, serif" font-size="11" fill="#8a7a6a">• Narrow neck pitcher naturally limits flow rate</text>
+  <text x="90" y="534" font-family="Georgia, serif" font-size="11" fill="#8a7a6a">• Wide mouth pitcher allows faster flow (easier to control)</text>
+  
+  <text x="440" y="410" font-family="Georgia, serif" font-size="12" fill="#5a4a3a" font-weight="bold">Material Properties:</text>
+  <text x="440" y="430" font-family="Georgia, serif" font-size="11" fill="#8a7a6a">• Ceramic weight provides proprioceptive feedback</text>
+  <text x="440" y="448" font-family="Georgia, serif" font-size="11" fill="#8a7a6a">• Glass cups let child see water level rising</text>
+  <text x="440" y="466" font-family="Georgia, serif" font-size="11" fill="#8a7a6a">• Wooden tray contains spills — easy cleanup</text>
+  
+  <text x="440" y="496" font-family="Georgia, serif" font-size="12" fill="#5a4a3a" font-weight="bold">Progression Design:</text>
+  <text x="440" y="516" font-family="Georgia, serif" font-size="11" fill="#8a7a6a">• Start with dry materials (forgiving of errors)</text>
+  <text x="440" y="534" font-family="Georgia, serif" font-size="11" fill="#8a7a6a">• Progress to water (clear visual feedback)</text>
+</svg>

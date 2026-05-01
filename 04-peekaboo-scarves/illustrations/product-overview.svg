@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf6ef"/>
+      <stop offset="100%" stop-color="#f0e8d8"/>
+    </linearGradient>
+    <pattern id="silk" width="8" height="8" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="8" y2="8" stroke="#d4c8a8" stroke-width="0.5" opacity="0.3"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+  <!-- Title -->
+  <text x="400" y="50" text-anchor="middle" font-family="Georgia" font-size="28" fill="#5a4a3a" font-weight="bold">ẨN MẤT — Peekaboo Scarves</text>
+  <text x="400" y="78" text-anchor="middle" font-family="Georgia" font-size="14" fill="#8a7a6a" font-style="italic">Product Overview — 9-12 months</text>
+  
+  <!-- Wooden ring holder -->
+  <circle cx="400" cy="300" r="60" fill="none" stroke="#b8945a" stroke-width="12" opacity="0.9"/>
+  <circle cx="400" cy="300" r="60" fill="none" stroke="#d4a855" stroke-width="6" opacity="0.5"/>
+  <text x="400" y="380" text-anchor="middle" font-family="Georgia" font-size="12" fill="#8a7a6a">Beechwood Ring Holder ⌀120mm</text>
+  
+  <!-- Silk scarves (3, left side) -->
+  <g transform="translate(150, 180)">
+    <rect x="0" y="0" width="80" height="80" rx="4" fill="#e8dcc4" opacity="0.5" stroke="#c4b898" stroke-width="1"/>
+    <rect x="0" y="0" width="80" height="80" rx="4" fill="url(#silk)"/>
+    <text x="40" y="95" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Silk — Natural</text>
+  </g>
+  <g transform="translate(150, 290)">
+    <rect x="0" y="0" width="80" height="80" rx="4" fill="#c8d8c0" opacity="0.5" stroke="#a8b8a0" stroke-width="1"/>
+    <rect x="0" y="0" width="80" height="80" rx="4" fill="url(#silk)"/>
+    <text x="40" y="95" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Silk — Sage</text>
+  </g>
+  <g transform="translate(150, 400)">
+    <rect x="0" y="0" width="80" height="80" rx="4" fill="#d8c8b0" opacity="0.5" stroke="#b8a890" stroke-width="1"/>
+    <rect x="0" y="0" width="80" height="80" rx="4" fill="url(#silk)"/>
+    <text x="40" y="95" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Silk — Terracotta</text>
+  </g>
+  
+  <!-- Cotton scarves (3, right side) -->
+  <g transform="translate(570, 180)">
+    <rect x="0" y="0" width="80" height="80" rx="4" fill="#e0d4c0" stroke="#c0b4a0" stroke-width="1.5"/>
+    <text x="40" y="45" text-anchor="middle" font-family="Georgia" font-size="9" fill="#6a5a4a">COTTON</text>
+    <text x="40" y="95" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Cotton — Oat</text>
+  </g>
+  <g transform="translate(570, 290)">
+    <rect x="0" y="0" width="80" height="80" rx="4" fill="#c0bca8" stroke="#a0a090" stroke-width="1.5"/>
+    <text x="40" y="45" text-anchor="middle" font-family="Georgia" font-size="9" fill="#6a5a4a">COTTON</text>
+    <text x="40" y="95" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Cotton — Stone</text>
+  </g>
+  <g transform="translate(570, 400)">
+    <rect x="0" y="0" width="80" height="80" rx="4" fill="#b8b0a0" stroke="#989080" stroke-width="1.5"/>
+    <text x="40" y="45" text-anchor="middle" font-family="Georgia" font-size="9" fill="#6a5a4a">COTTON</text>
+    <text x="40" y="95" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Cotton — Bark</text>
+  </g>
+  
+  <!-- Labels -->
+  <text x="190" y="160" text-anchor="middle" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">3 Silk Scarves</text>
+  <text x="190" y="175" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Semi-transparent</text>
+  <text x="610" y="160" text-anchor="middle" font-family="Georgia" font-size="14" fill="#5a4a3a" font-weight="bold">3 Cotton Scarves</text>
+  <text x="610" y="175" text-anchor="middle" font-family="Georgia" font-size="10" fill="#8a7a6a">Opaque</text>
+  
+  <!-- Arrow showing silk transparency -->
+  <line x1="250" y1="220" x2="340" y2="280" stroke="#c4a87a" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="280" y="245" font-family="Georgia" font-size="9" fill="#c4a87a" transform="rotate(-20, 280, 245)">see-through</text>
+  
+  <!-- Footer specs -->
+  <rect x="50" y="520" width="700" height="60" rx="6" fill="#f5efe5" stroke="#e0d8c8"/>
+  <text x="400" y="545" text-anchor="middle" font-family="Georgia" font-size="12" fill="#5a4a3a">6 scarves (3 silk + 3 cotton) · 30×30cm each · Natural dyes · OEKO-TEX certified</text>
+  <text x="400" y="565" text-anchor="middle" font-family="Georgia" font-size="11" fill="#8a7a6a">Hemmed edges · No loose threads · Wooden ring holder included</text>
+</svg>

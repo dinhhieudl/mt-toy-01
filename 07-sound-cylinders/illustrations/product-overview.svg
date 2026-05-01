@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4a574;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b8864e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="tray" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#c49a6c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a07840;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="600" fill="#faf6f0"/>
+  
+  <!-- Title -->
+  <text x="400" y="50" text-anchor="middle" font-family="Georgia" font-size="28" fill="#5a4a3a" font-weight="bold">ÂM THANH — Sound Match</text>
+  <text x="400" y="78" text-anchor="middle" font-family="Georgia" font-size="16" fill="#8a7a6a">Product Overview — 12 Sound Cylinders with Wooden Tray</text>
+  
+  <!-- Tray base -->
+  <rect x="120" y="320" width="560" height="180" rx="8" fill="url(#tray)" stroke="#8a6a3a" stroke-width="2"/>
+  <rect x="130" y="330" width="540" height="160" rx="4" fill="#b8864e" stroke="#9a7a4e" stroke-width="1"/>
+  
+  <!-- Tray slots (6 pairs = 12 slots in 2 rows) -->
+  <!-- Row 1 - 6 cylinders -->
+  <g transform="translate(160, 200)">
+    <!-- Cylinder 1 - rice (red cap) -->
+    <rect x="0" y="0" width="25" height="60" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="2" y="0" width="21" height="12" rx="4" fill="#c0392b" stroke="#a02020" stroke-width="1"/>
+    <text x="12" y="90" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">rice</text>
+    
+    <!-- Cylinder 2 - sand -->
+    <rect x="70" y="0" width="25" height="60" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="72" y="0" width="21" height="12" rx="4" fill="#4a7ab5" stroke="#3a5a8a" stroke-width="1"/>
+    <text x="82" y="90" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">sand</text>
+    
+    <!-- Cylinder 3 - pebbles -->
+    <rect x="140" y="0" width="25" height="60" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="142" y="0" width="21" height="12" rx="4" fill="#4a7ab5" stroke="#3a5a8a" stroke-width="1"/>
+    <text x="152" y="90" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">pebbles</text>
+    
+    <!-- Cylinder 4 - beads -->
+    <rect x="210" y="0" width="25" height="60" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="212" y="0" width="21" height="12" rx="4" fill="#4a7ab5" stroke="#3a5a8a" stroke-width="1"/>
+    <text x="222" y="90" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">beads</text>
+    
+    <!-- Cylinder 5 - salt -->
+    <rect x="280" y="0" width="25" height="60" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="282" y="0" width="21" height="12" rx="4" fill="#4a7ab5" stroke="#3a5a8a" stroke-width="1"/>
+    <text x="292" y="90" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">salt</text>
+    
+    <!-- Cylinder 6 - beans -->
+    <rect x="350" y="0" width="25" height="60" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="352" y="0" width="21" height="12" rx="4" fill="#4a7ab5" stroke="#3a5a8a" stroke-width="1"/>
+    <text x="362" y="90" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">beans</text>
+  </g>
+  
+  <!-- Row 2 - matching pairs (red cap pair highlighted) -->
+  <g transform="translate(160, 340)">
+    <!-- Matching cylinder 1 - rice (red cap) -->
+    <rect x="0" y="0" width="25" height="60" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="2" y="0" width="21" height="12" rx="4" fill="#c0392b" stroke="#a02020" stroke-width="1"/>
+    <text x="12" y="78" text-anchor="middle" font-family="Georgia" font-size="9" fill="#c0392b" font-weight="bold">rice ★</text>
+    
+    <!-- Matching cylinder 2 - sand -->
+    <rect x="70" y="0" width="25" height="60" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="72" y="0" width="21" height="12" rx="4" fill="#4a7ab5" stroke="#3a5a8a" stroke-width="1"/>
+    <text x="82" y="78" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">sand</text>
+    
+    <!-- Matching cylinder 3 - pebbles -->
+    <rect x="140" y="0" width="25" height="60" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="142" y="0" width="21" height="12" rx="4" fill="#4a7ab5" stroke="#3a5a8a" stroke-width="1"/>
+    <text x="152" y="78" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">pebbles</text>
+    
+    <!-- Matching cylinder 4 - beads -->
+    <rect x="210" y="0" width="25" height="60" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="212" y="0" width="21" height="12" rx="4" fill="#4a7ab5" stroke="#3a5a8a" stroke-width="1"/>
+    <text x="222" y="78" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">beads</text>
+    
+    <!-- Matching cylinder 5 - salt -->
+    <rect x="280" y="0" width="25" height="60" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="282" y="0" width="21" height="12" rx="4" fill="#4a7ab5" stroke="#3a5a8a" stroke-width="1"/>
+    <text x="292" y="78" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">salt</text>
+    
+    <!-- Matching cylinder 6 - beans -->
+    <rect x="350" y="0" width="25" height="60" rx="12" fill="#d4a574" stroke="#8a6a3a" stroke-width="1.5"/>
+    <rect x="352" y="0" width="21" height="12" rx="4" fill="#4a7ab5" stroke="#3a5a8a" stroke-width="1"/>
+    <text x="362" y="78" text-anchor="middle" font-family="Georgia" font-size="9" fill="#8a7a6a">beans</text>
+  </g>
+  
+  <!-- Arrow showing matching -->
+  <path d="M195 310 L195 330" stroke="#c0392b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#c0392b"/>
+    </marker>
+  </defs>
+  
+  <!-- Labels -->
+  <text x="80" y="240" font-family="Georgia" font-size="12" fill="#5a4a3a" font-weight="bold">Row 1</text>
+  <text x="80" y="380" font-family="Georgia" font-size="12" fill="#5a4a3a" font-weight="bold">Row 2</text>
+  
+  <!-- Info box -->
+  <rect x="560" y="160" width="220" height="200" rx="6" fill="#f5efe5" stroke="#c4a87a" stroke-width="1"/>
+  <text x="580" y="185" font-family="Georgia" font-size="13" fill="#5a4a3a" font-weight="bold">Specifications</text>
+  <text x="580" y="210" font-family="Georgia" font-size="11" fill="#6a5a4a">• 12 cylinders (6 pairs)</text>
+  <text x="580" y="230" font-family="Georgia" font-size="11" fill="#6a5a4a">• ⌀25mm × 60mm each</text>
+  <text x="580" y="250" font-family="Georgia" font-size="11" fill="#6a5a4a">• Beechwood body + caps</text>
+  <text x="580" y="270" font-family="Georgia" font-size="11" fill="#6a5a4a">• 6 fill materials</text>
+  <text x="580" y="290" font-family="Georgia" font-size="11" fill="#6a5a4a">• Wooden tray: 12 slots</text>
+  <text x="580" y="310" font-family="Georgia" font-size="11" fill="#6a5a4a">• Red caps = demo pair</text>
+  <text x="580" y="330" font-family="Georgia" font-size="11" fill="#6a5a4a">• Blue caps = practice</text>
+  <text x="580" y="350" font-family="Georgia" font-size="11" fill="#6a5a4a">• Age: 24-30 months</text>
+  
+  <!-- Shake icon -->
+  <g transform="translate(620, 420)">
+    <text x="0" y="0" font-family="Georgia" font-size="40" fill="#c4a87a">🔊</text>
+    <text x="50" y="15" font-family="Georgia" font-size="12" fill="#8a7a6a">Shake &amp; Listen!</text>
+  </g>
+  
+  <text x="400" y="570" text-anchor="middle" font-family="Georgia" font-size="11" fill="#ccc">ÂM THANH — Montessori Sound Cylinders — Product Overview</text>
+</svg>

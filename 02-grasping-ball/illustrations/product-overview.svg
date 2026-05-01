@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf7f2"/>
+      <stop offset="100%" stop-color="#f0ebe3"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4a96a"/>
+      <stop offset="100%" stop-color="#c49a5c"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="2" dy="3" stdDeviation="4" flood-color="#00000020"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="45" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#5a4a3a" font-weight="bold">TAY NHỎ — Little Hand</text>
+  <text x="400" y="73" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8a7a6a" font-style="italic">Grasping Ball · Product Overview</text>
+  <!-- Main ball illustration -->
+  <circle cx="250" cy="300" r="120" fill="url(#wood)" filter="url(#shadow)" stroke="#b8956a" stroke-width="2"/>
+  <!-- Texture zone indicators on ball -->
+  <path d="M180,240 Q210,200 250,220" fill="none" stroke="#8a6a3a" stroke-width="2" stroke-dasharray="4,2"/>
+  <path d="M280,220 Q320,200 320,240" fill="none" stroke="#8a6a3a" stroke-width="2" stroke-dasharray="4,2"/>
+  <!-- Dots texture zone -->
+  <circle cx="220" cy="260" r="3" fill="#8a6a3a"/>
+  <circle cx="235" cy="250" r="3" fill="#8a6a3a"/>
+  <circle cx="225" cy="275" r="3" fill="#8a6a3a"/>
+  <!-- Lines texture zone -->
+  <line x1="275" y1="250" x2="295" y2="250" stroke="#8a6a3a" stroke-width="2"/>
+  <line x1="280" y1="260" x2="300" y2="260" stroke="#8a6a3a" stroke-width="2"/>
+  <line x1="275" y1="270" x2="295" y2="270" stroke="#8a6a3a" stroke-width="2"/>
+  <!-- Crosshatch zone -->
+  <line x1="195" y1="290" x2="215" y2="310" stroke="#8a6a3a" stroke-width="1.5"/>
+  <line x1="215" y1="290" x2="195" y2="310" stroke="#8a6a3a" stroke-width="1.5"/>
+  <!-- Concentric zone -->
+  <circle cx="260" cy="310" r="15" fill="none" stroke="#8a6a3a" stroke-width="1.5"/>
+  <circle cx="260" cy="310" r="8" fill="none" stroke="#8a6a3a" stroke-width="1.5"/>
+  <!-- Wavy zone -->
+  <path d="M230,340 Q240,330 250,340 Q260,350 270,340" fill="none" stroke="#8a6a3a" stroke-width="2"/>
+  <!-- Stripe zone -->
+  <line x1="280" y1="330" x2="310" y2="330" stroke="#8a6a3a" stroke-width="2"/>
+  <line x1="280" y1="340" x2="310" y2="340" stroke="#8a6a3a" stroke-width="2"/>
+  <line x1="280" y1="350" x2="310" y2="350" stroke="#8a6a3a" stroke-width="2"/>
+  <!-- Dimension line -->
+  <line x1="130" y1="300" x2="130" y2="180" stroke="#c4a87a" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="370" y1="300" x2="370" y2="180" stroke="#c4a87a" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="130" y1="185" x2="370" y2="185" stroke="#c4a87a" stroke-width="1"/>
+  <text x="250" y="178" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#c4a87a">⌀70mm</text>
+  <!-- Info panel -->
+  <rect x="420" y="120" width="340" height="380" rx="8" fill="#f5efe5" stroke="#e0d8c8" stroke-width="1"/>
+  <text x="590" y="155" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#5a4a3a" font-weight="bold">Specifications</text>
+  <line x1="440" y1="165" x2="740" y2="165" stroke="#e0d8c8" stroke-width="1"/>
+  <text x="450" y="195" font-family="Georgia,serif" font-size="13" fill="#5a4a3a" font-weight="bold">Age Range</text>
+  <text x="600" y="195" font-family="Georgia,serif" font-size="13" fill="#8a7a6a">3 – 6 months</text>
+  <text x="450" y="225" font-family="Georgia,serif" font-size="13" fill="#5a4a3a" font-weight="bold">Material</text>
+  <text x="600" y="225" font-family="Georgia,serif" font-size="13" fill="#8a7a6a">Beechwood</text>
+  <text x="450" y="255" font-family="Georgia,serif" font-size="13" fill="#5a4a3a" font-weight="bold">Diameter</text>
+  <text x="600" y="255" font-family="Georgia,serif" font-size="13" fill="#8a7a6a">70mm</text>
+  <text x="450" y="285" font-family="Georgia,serif" font-size="13" fill="#5a4a3a" font-weight="bold">Weight</text>
+  <text x="600" y="285" font-family="Georgia,serif" font-size="13" fill="#8a7a6a">60 – 80g</text>
+  <text x="450" y="315" font-family="Georgia,serif" font-size="13" fill="#5a4a3a" font-weight="bold">Texture Zones</text>
+  <text x="600" y="315" font-family="Georgia,serif" font-size="13" fill="#8a7a6a">6 distinct zones</text>
+  <text x="450" y="345" font-family="Georgia,serif" font-size="13" fill="#5a4a3a" font-weight="bold">Safety</text>
+  <text x="600" y="345" font-family="Georgia,serif" font-size="13" fill="#8a7a6a">EN 71 certified</text>
+  <text x="450" y="375" font-family="Georgia,serif" font-size="13" fill="#5a4a3a" font-weight="bold">Finish</text>
+  <text x="600" y="375" font-family="Georgia,serif" font-size="13" fill="#8a7a6a">Organic linseed oil</text>
+  <text x="450" y="405" font-family="Georgia,serif" font-size="13" fill="#5a4a3a" font-weight="bold">Core Skill</text>
+  <text x="600" y="405" font-family="Georgia,serif" font-size="13" fill="#8a7a6a">Palmar grasp</text>
+  <text x="450" y="435" font-family="Georgia,serif" font-size="13" fill="#5a4a3a" font-weight="bold">Design</text>
+  <text x="600" y="435" font-family="Georgia,serif" font-size="13" fill="#8a7a6a">Open sphere segments</text>
+  <text x="450" y="465" font-family="Georgia,serif" font-size="13" fill="#5a4a3a" font-weight="bold">Error Control</text>
+  <text x="600" y="465" font-family="Georgia,serif" font-size="12" fill="#8a7a6a">No wrong way to hold</text>
+  <!-- Highlight box -->
+  <rect x="440" y="480" width="300" height="15" rx="3" fill="#c4a87a" opacity="0.2"/>
+  <text x="400" y="580" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#ccc">TAY NHỎ — Montessori Grasping Ball · Product Specification</text>
+</svg>
